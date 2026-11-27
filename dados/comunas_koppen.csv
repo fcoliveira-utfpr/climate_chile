@@ -1,0 +1,344 @@
+id,region,provincia,comuna,koppen,koppen_id,pct_area,t_anual,t_mes_frio,t_mes_quente,p_anual,p_mes_seco,pet_anual,composicao,estabilidad
+CHL.2.1.1_1,Antofagasta,Antofagasta,Antofagasta,BWk,8,66.56,12.31,7.63,15.78,61.19,0.44,1477.3,BWk 66.6% · BWh 15.9% · BSk 11.1% · ET 6.3%,82.5
+CHL.2.2.1_1,Antofagasta,El Loa,Calama,BWk,8,72.9,9.62,5.68,12.31,139.98,1.86,1407.17,BWk 72.9% · BSk 21.0% · ET 6.0%,83.24
+CHL.2.3.1_1,Antofagasta,Tocopilla,María Elena,BWh,7,62.77,18.38,15.05,20.56,19.93,0.16,1624.04,BWh 62.8% · BWk 37.1%,94.99
+CHL.2.1.2_1,Antofagasta,Antofagasta,Mejillones,BWk,8,83.36,17.13,14.48,19.81,19.12,0.77,1449.34,BWk 83.4% · BWh 16.6%,88.6
+CHL.2.2.2_1,Antofagasta,El Loa,Ollagüe,BSk,6,64.34,4.8,0.72,7.86,306.64,3.39,1252.9,BSk 64.3% · ET 28.9% · BWk 6.5%,58.53
+CHL.2.2.3_1,Antofagasta,El Loa,San Pedro de Atacama,BWk,8,42.7,7.52,1.56,11.64,186.27,1.98,1349.42,BWk 42.7% · BSk 38.1% · ET 17.9% · Csc 1.1%,69.73
+CHL.2.1.3_1,Antofagasta,Antofagasta,Sierra Gorda,BWk,8,74.58,15.79,12.15,18.28,19.16,0.06,1583.26,BWk 74.6% · BWh 25.4%,93.9
+CHL.2.1.4_1,Antofagasta,Antofagasta,Taltal,BWk,8,92.9,13.54,9.27,16.76,48.51,0.7,1488.32,BWk 92.9% · BSk 6.2%,91.64
+CHL.2.3.2_1,Antofagasta,Tocopilla,Tocopilla,BWk,8,97.35,15.91,13.66,18.06,46.99,2.55,1484.39,BWk 97.4% · BWh 2.6%,97.25
+CHL.4.1.1_1,Arica y Parinacota,Arica,Arica,BWh,7,52.38,16.57,14.81,18.38,150.82,0.96,1438.32,BWh 52.4% · BWk 27.1% · BSk 18.8% · Cwc 1.0% · ET 0.6%,81.78
+CHL.4.1.2_1,Arica y Parinacota,Arica,Camarones,BWk,8,30.91,13.54,11.66,15.16,253.58,0.93,1399.37,BWk 30.9% · ET 28.1% · BWh 26.5% · BSk 10.9% · Cwc 3.0% · Cwb 0.6%,73.05
+CHL.4.2.1_1,Arica y Parinacota,Parinacota,General Lagos,ET,30,83.49,5.46,3.39,7.32,471.32,1.9,1309.22,ET 83.5% · BSk 16.3%,72.0
+CHL.4.2.2_1,Arica y Parinacota,Parinacota,Putre,ET,30,85.97,5.01,2.72,6.88,575.62,1.99,1271.1,ET 86.0% · BSk 8.3% · Cwb 2.9% · Cwc 2.8%,78.19
+CHL.5.3.1_1,Atacama,Huasco,Alto del Carmen,ET,30,49.9,3.65,-4.53,10.6,430.36,15.32,1156.43,ET 49.9% · BSk 17.0% · Csb 9.7% · BWk 7.8% · Dsc 6.9% · Cfb 2.4% · Dfc 2.2% · Csc 1.2% · BWh 0.9% · Cfc 0.8% · Dsb 0.6%,59.64
+CHL.5.2.1_1,Atacama,Copiapó,Caldera,BWk,8,100.0,15.46,12.46,18.61,31.43,0.7,1348.63,BWk 100.0%,97.96
+CHL.5.1.1_1,Atacama,Chañaral,Chañaral,BWk,8,85.13,16.72,13.09,19.86,31.72,0.7,1390.33,BWk 85.1% · BWh 14.9%,91.89
+CHL.5.2.2_1,Atacama,Copiapó,Copiapó,BWk,8,51.35,9.51,3.16,14.5,139.26,2.58,1266.52,BWk 51.4% · ET 27.4% · BSk 10.9% · BWh 4.9% · Csb 2.0% · Dsc 1.7% · EF 1.3% · Csc 0.6%,76.75
+CHL.5.1.2_1,Atacama,Chañaral,Diego de Almagro,BSk,6,32.28,5.93,-1.35,11.32,142.02,1.9,1243.96,BSk 32.3% · ET 31.8% · BWk 27.9% · BWh 7.8%,61.41
+CHL.5.3.2_1,Atacama,Huasco,Freirina,BWk,8,100.0,15.07,11.37,18.66,60.54,0.57,1352.58,BWk 100.0%,90.31
+CHL.5.3.3_1,Atacama,Huasco,Huasco,BWk,8,100.0,15.53,11.99,19.14,37.0,0.26,1307.4,BWk 100.0%,97.56
+CHL.5.2.3_1,Atacama,Copiapó,Tierra Amarilla,ET,30,47.39,4.95,-3.03,11.23,321.46,8.71,1184.6,ET 47.4% · Csb 14.8% · BWk 13.2% · BSk 8.8% · Dsc 8.8% · BWh 3.3% · Dsb 2.2% · Csc 1.0% · EF 0.6%,62.75
+CHL.5.3.4_1,Atacama,Huasco,Vallenar,BWk,8,71.88,14.31,9.07,18.64,116.25,3.04,1363.83,BWk 71.9% · BSk 14.9% · BWh 5.1% · Csb 3.2% · ET 2.7% · Csc 2.0%,72.13
+CHL.1.1.1_1,Aysén del General Carlos Ibáñez del Campo,Aysén,Aysén,Cfb,10,48.55,6.5,2.21,10.8,4676.11,285.48,685.92,Cfb 48.6% · ET 26.9% · Cfc 23.9% · EF 0.7%,75.44
+CHL.1.4.1_1,Aysén del General Carlos Ibáñez del Campo,General Carrera,Chile Chico,ET,30,56.92,3.41,-1.34,8.64,2433.67,114.39,811.99,ET 56.9% · Cfb 16.6% · Cfc 10.3% · Csb 9.6% · EF 4.0% · Csc 2.5%,68.8
+CHL.1.1.2_1,Aysén del General Carlos Ibáñez del Campo,Aysén,Cisnes,Cfb,10,60.6,7.42,3.08,11.99,3838.6,198.97,731.4,Cfb 60.6% · Cfc 21.8% · ET 17.6%,77.05
+CHL.1.2.1_1,Aysén del General Carlos Ibáñez del Campo,Capitán Prat,Cochrane,ET,30,59.87,3.23,-1.81,8.7,2344.04,115.75,761.61,ET 59.9% · Cfb 20.1% · Cfc 18.0% · EF 1.0% · Csb 0.9%,64.84
+CHL.1.3.1_1,Aysén del General Carlos Ibáñez del Campo,Coyhaique,Coyhaique,ET,30,38.68,4.85,-0.83,10.53,1748.46,82.78,835.04,ET 38.7% · Cfc 29.4% · Cfb 18.9% · Csb 9.7% · Csc 3.3%,49.43
+CHL.1.1.3_1,Aysén del General Carlos Ibáñez del Campo,Aysén,Guaitecas,Cfb,10,100.0,10.17,7.94,12.85,2383.4,116.51,873.49,Cfb 100.0%,82.93
+CHL.1.3.2_1,Aysén del General Carlos Ibáñez del Campo,Coyhaique,Lago Verde,ET,30,40.24,4.85,-0.55,10.63,2143.23,92.85,820.54,ET 40.2% · Cfc 26.7% · Cfb 19.4% · Csb 7.8% · Csc 5.9%,52.52
+CHL.1.2.2_1,Aysén del General Carlos Ibáñez del Campo,Capitán Prat,O'Higgins,ET,30,74.18,1.39,-2.92,6.02,3005.36,164.63,683.74,ET 74.2% · Cfc 16.0% · EF 8.1% · Cfb 1.8%,78.92
+CHL.1.4.2_1,Aysén del General Carlos Ibáñez del Campo,General Carrera,Río Ibáñez,ET,30,58.0,3.86,-1.08,9.49,2454.3,118.75,803.9,ET 58.0% · Cfc 17.8% · Cfb 16.9% · Csb 7.2%,66.99
+CHL.1.2.3_1,Aysén del General Carlos Ibáñez del Campo,Capitán Prat,Tortel,ET,30,51.82,4.78,0.77,8.85,6237.55,425.34,636.62,ET 51.8% · Cfc 27.2% · Cfb 19.3% · EF 1.8%,74.3
+CHL.6.2.1_1,Biobío,Biobío,Alto Biobío,Cfb,10,56.18,6.12,-0.29,13.16,2395.76,53.71,1061.85,Cfb 56.2% · Cfc 24.3% · ET 9.9% · Dfc 4.5% · Csb 2.5% · Csc 1.4% · Dsc 1.2%,14.77
+CHL.6.2.2_1,Biobío,Biobío,Antuco,Csb,13,41.57,6.4,0.3,13.26,2233.19,39.88,1123.23,Csb 41.6% · Cfb 21.1% · Cfc 15.5% · Csc 14.6% · ET 5.7% · Dsc 1.0% · Dfc 0.6%,45.33
+CHL.6.1.1_1,Biobío,Arauco,Arauco,Csb,13,100.0,12.3,8.74,16.36,1712.21,18.39,1096.23,Csb 100.0%,91.51
+CHL.6.2.3_1,Biobío,Biobío,Cabrero,Csb,13,100.0,13.33,7.96,19.34,991.56,11.43,1160.22,Csb 100.0%,94.26
+CHL.6.1.2_1,Biobío,Arauco,Cañete,Csb,13,98.37,11.09,7.48,15.07,2083.55,34.76,1032.73,Csb 98.4% · Cfb 1.4%,81.74
+CHL.6.3.1_1,Biobío,Concepción,Chiguayante,Csb,13,100.0,12.76,8.26,17.89,1397.65,11.47,1129.04,Csb 100.0%,90.72
+CHL.6.3.2_1,Biobío,Concepción,Concepción,Csb,13,100.0,13.01,8.36,18.3,1280.66,10.47,1112.22,Csb 100.0%,92.03
+CHL.6.1.3_1,Biobío,Arauco,Contulmo,Csb,13,98.73,10.81,6.68,15.31,1792.69,31.88,992.05,Csb 98.7% · Cfb 1.3%,88.59
+CHL.6.3.3_1,Biobío,Concepción,Coronel,Csb,13,100.0,12.7,8.73,17.24,1496.14,12.79,1110.6,Csb 100.0%,90.57
+CHL.6.1.4_1,Biobío,Arauco,Curanilahue,Csb,13,100.0,11.04,6.68,15.98,2200.38,27.0,1045.77,Csb 100.0%,88.71
+CHL.6.3.4_1,Biobío,Concepción,Florida,Csb,13,100.0,12.86,7.67,18.76,995.05,8.68,1153.47,Csb 100.0%,92.96
+CHL.6.3.5_1,Biobío,Concepción,Hualpén,Csb,13,100.0,13.14,9.7,17.05,1186.03,9.84,1159.14,Csb 100.0%,90.0
+CHL.6.3.6_1,Biobío,Concepción,Hualqui,Csb,13,100.0,12.97,7.88,18.76,1059.62,9.25,1103.83,Csb 100.0%,93.28
+CHL.6.2.4_1,Biobío,Biobío,Laja,Csb,13,100.0,13.53,8.12,19.59,945.98,10.36,1193.14,Csb 100.0%,93.84
+CHL.6.1.5_1,Biobío,Arauco,Lebu,Csb,13,100.0,12.12,9.57,15.06,1898.09,27.82,1054.22,Csb 100.0%,91.94
+CHL.6.1.6_1,Biobío,Arauco,Los Alamos,Csb,13,100.0,10.93,7.37,14.98,2265.45,33.69,1043.15,Csb 100.0%,85.08
+CHL.6.2.5_1,Biobío,Biobío,Los Angeles,Csb,13,100.0,13.12,7.75,19.08,1238.1,16.72,1177.9,Csb 100.0%,95.77
+CHL.6.3.7_1,Biobío,Concepción,Lota,Csb,13,100.0,11.98,7.49,17.11,1811.68,16.37,1080.25,Csb 100.0%,90.08
+CHL.6.2.6_1,Biobío,Biobío,Mulchén,Csb,13,58.07,11.07,5.59,16.88,2022.74,39.99,1070.13,Csb 58.1% · Cfb 39.5% · Cfc 2.5%,58.23
+CHL.6.2.7_1,Biobío,Biobío,Nacimiento,Csb,13,100.0,12.35,7.02,18.34,1207.55,13.1,1088.96,Csb 100.0%,90.72
+CHL.6.2.8_1,Biobío,Biobío,Negrete,Csb,13,100.0,13.38,8.05,19.24,933.61,11.32,1246.5,Csb 100.0%,90.28
+CHL.6.3.8_1,Biobío,Concepción,Penco,Csb,13,100.0,12.83,8.26,18.04,1412.48,11.78,1120.21,Csb 100.0%,91.57
+CHL.6.2.9_1,Biobío,Biobío,Quilaco,Cfb,10,68.49,8.76,2.59,15.16,2455.98,55.42,1064.14,Cfb 68.5% · Csb 16.3% · Cfc 13.9% · ET 1.3%,21.7
+CHL.6.2.10_1,Biobío,Biobío,Quilleco,Csb,13,64.54,10.91,5.4,16.85,2182.92,38.44,1081.04,Csb 64.5% · Cfb 31.8% · Cfc 3.2%,62.68
+CHL.6.3.9_1,Biobío,Concepción,San Pedro de la Paz,Csb,13,100.0,12.9,9.02,17.33,1512.84,12.47,1148.05,Csb 100.0%,90.0
+CHL.6.2.11_1,Biobío,Biobío,San Rosendo,Csb,13,100.0,13.4,8.03,19.48,996.56,9.69,1147.56,Csb 100.0%,93.33
+CHL.6.2.12_1,Biobío,Biobío,Santa Bárbara,Cfb,10,62.7,9.68,3.8,15.87,2506.3,50.23,1053.69,Cfb 62.7% · Csb 24.7% · Cfc 10.0% · ET 2.6%,29.17
+CHL.6.3.10_1,Biobío,Concepción,Santa Juana,Csb,13,100.0,12.25,7.02,18.2,1380.93,13.06,1079.73,Csb 100.0%,92.29
+CHL.6.3.11_1,Biobío,Concepción,Talcahuano,Csb,13,100.0,13.13,9.56,17.19,1150.87,9.57,1166.18,Csb 100.0%,90.0
+CHL.6.1.7_1,Biobío,Arauco,Tirúa,Csb,13,59.94,11.41,8.21,14.9,2006.67,39.45,1003.58,Csb 59.9% · Cfb 40.1%,60.9
+CHL.6.3.12_1,Biobío,Concepción,Tomé,Csb,13,100.0,12.66,8.25,17.7,1206.44,10.15,1139.16,Csb 100.0%,92.89
+CHL.6.2.13_1,Biobío,Biobío,Tucapel,Csb,13,53.34,9.96,4.29,16.04,2323.55,38.01,1085.78,Csb 53.3% · Cfb 38.3% · Cfc 8.1%,49.91
+CHL.6.2.14_1,Biobío,Biobío,Yumbel,Csb,13,100.0,13.23,7.88,19.28,989.01,9.75,1182.0,Csb 100.0%,93.31
+CHL.7.2.1_1,Coquimbo,Elqui,Andacollo,BSk,6,90.89,15.06,10.23,19.29,193.49,1.39,1267.35,BSk 90.9% · BWk 9.1%,34.88
+CHL.7.1.1_1,Coquimbo,Choapa,Canela,Csb,13,70.74,13.8,9.75,17.81,307.44,1.84,1299.3,Csb 70.7% · BSk 29.3%,50.57
+CHL.7.3.1_1,Coquimbo,Limarí,Combarbalá,BSk,6,53.05,11.89,5.04,17.89,348.85,6.39,1290.66,BSk 53.0% · Csb 28.3% · ET 10.1% · Dsc 5.6% · BWk 1.8% · Dsb 1.0%,44.23
+CHL.7.2.2_1,Coquimbo,Elqui,Coquimbo,BWk,8,63.12,15.32,11.59,19.03,144.79,0.74,1312.13,BWk 63.1% · BSk 36.9%,53.02
+CHL.7.1.2_1,Coquimbo,Choapa,Illapel,Csb,13,55.05,10.86,4.06,17.04,447.29,9.33,1235.33,Csb 55.0% · BSk 20.8% · ET 16.0% · Dsc 5.6% · Csa 1.2% · Dsb 1.1%,50.64
+CHL.7.2.3_1,Coquimbo,Elqui,La Higuera,BWk,8,68.53,13.11,8.15,17.4,167.2,5.09,1296.53,BWk 68.5% · BSk 19.6% · Cfb 6.0% · ET 2.3% · Cfc 2.1% · BWh 0.9% · Dfc 0.6%,63.5
+CHL.7.2.4_1,Coquimbo,Elqui,La Serena,BWk,8,59.36,14.94,10.61,18.76,158.01,2.87,1252.93,BWk 59.4% · BSk 40.2%,53.24
+CHL.7.1.3_1,Coquimbo,Choapa,Los Vilos,Csb,13,99.92,13.74,9.07,18.18,383.72,1.51,1249.06,Csb 99.9%,61.83
+CHL.7.3.2_1,Coquimbo,Limarí,Monte Patria,Csb,13,30.68,7.69,-0.04,14.77,520.02,18.78,1147.13,Csb 30.7% · ET 26.7% · BSk 26.1% · Dsc 8.8% · Dsb 3.1% · BSh 2.1% · Csc 1.2% · Cfb 0.9%,50.12
+CHL.7.3.3_1,Coquimbo,Limarí,Ovalle,BWk,8,51.65,15.18,10.6,19.55,165.82,0.78,1337.46,BWk 51.6% · BSk 43.4% · Csb 5.0%,52.62
+CHL.7.2.5_1,Coquimbo,Elqui,Paihuano,ET,30,53.8,2.97,-5.52,10.52,678.14,30.39,1113.11,ET 53.8% · Csb 20.0% · Dsc 9.3% · BSk 8.7% · Dsb 3.8% · Cfb 2.0% · Dfc 1.4% · Dfb 0.9%,62.04
+CHL.7.3.4_1,Coquimbo,Limarí,Punitaqui,BSk,6,74.04,14.69,9.85,19.2,183.6,0.62,1314.05,BSk 74.0% · BWk 22.0% · Csb 4.0%,40.25
+CHL.7.3.5_1,Coquimbo,Limarí,Río Hurtado,BSk,6,42.5,8.05,1.21,14.23,505.62,21.0,1152.28,BSk 42.5% · ET 31.6% · Csb 11.2% · Cfb 9.2% · BWk 1.8% · Dsc 1.4% · Dfc 1.2% · Csc 0.6%,52.57
+CHL.7.1.4_1,Coquimbo,Choapa,Salamanca,Csb,13,42.47,7.43,-0.74,14.83,528.14,13.0,1156.31,Csb 42.5% · ET 27.9% · BSk 14.9% · Dsc 8.1% · Dsb 3.7% · BSh 2.4% · Csa 0.5%,57.97
+CHL.7.2.6_1,Coquimbo,Elqui,Vicuña,ET,30,48.66,4.29,-3.98,11.51,529.0,23.02,1129.05,ET 48.7% · BSk 21.5% · Cfb 10.5% · Dfc 5.1% · Dsc 2.6% · BWk 2.6% · Csb 2.1% · Dsb 1.8% · BWh 1.7% · Cfc 1.5% · Dfb 1.2%,62.02
+CHL.3.2.1_1,La Araucanía,Malleco,Angol,Csb,13,99.77,10.75,5.78,16.27,1345.91,19.11,1087.11,Csb 99.8%,86.41
+CHL.3.1.1_1,La Araucanía,Cautín,Carahue,Csb,13,73.87,10.78,7.42,14.44,1697.68,36.46,991.0,Csb 73.9% · Cfb 26.1%,74.67
+CHL.3.1.2_1,La Araucanía,Cautín,Cholchol,Csb,13,100.0,11.37,7.06,16.06,1208.11,25.38,1039.51,Csb 100.0%,95.89
+CHL.3.2.2_1,La Araucanía,Malleco,Collipulli,Csb,13,50.49,10.47,5.13,16.07,2115.18,46.01,1051.0,Csb 50.5% · Cfb 46.5% · Cfc 3.0%,53.0
+CHL.3.1.3_1,La Araucanía,Cautín,Cunco,Cfb,10,91.71,9.56,4.29,15.0,3220.72,91.93,969.23,Cfb 91.7% · Cfc 7.2% · ET 1.1%,35.92
+CHL.3.2.3_1,La Araucanía,Malleco,Curacautín,Cfb,10,76.93,7.58,1.84,13.57,3157.55,88.09,978.62,Cfb 76.9% · Cfc 18.9% · ET 4.2%,26.81
+CHL.3.1.4_1,La Araucanía,Cautín,Curarrehue,Cfb,10,63.43,6.57,0.47,13.06,3019.69,73.8,980.24,Cfb 63.4% · Cfc 26.1% · ET 10.4%,26.16
+CHL.3.2.4_1,La Araucanía,Malleco,Ercilla,Csb,13,87.58,11.29,6.36,16.63,1490.48,29.72,1072.32,Csb 87.6% · Cfb 12.4%,83.02
+CHL.3.1.5_1,La Araucanía,Cautín,Freire,Cfb,10,55.84,11.76,7.25,16.67,1841.08,44.85,1021.54,Cfb 55.8% · Csb 44.2%,51.31
+CHL.3.1.6_1,La Araucanía,Cautín,Galvarino,Csb,13,99.88,11.56,7.02,16.57,1155.79,23.77,1040.59,Csb 99.9%,95.77
+CHL.3.1.7_1,La Araucanía,Cautín,Gorbea,Cfb,10,61.15,11.39,6.83,16.36,1832.28,42.54,982.97,Cfb 61.2% · Csb 38.8%,45.28
+CHL.3.1.8_1,La Araucanía,Cautín,Lautaro,Cfb,10,55.21,10.89,6.17,15.92,1879.07,50.34,1016.68,Cfb 55.2% · Csb 44.7%,54.35
+CHL.3.1.9_1,La Araucanía,Cautín,Loncoche,Cfb,10,98.03,11.03,6.39,15.98,2225.94,56.29,955.56,Cfb 98.0% · Csb 2.0%,23.01
+CHL.3.2.5_1,La Araucanía,Malleco,Lonquimay,Cfb,10,31.38,5.76,-0.71,12.87,1932.71,46.35,1045.66,Cfb 31.4% · Cfc 23.3% · Csb 22.4% · ET 7.3% · Csc 7.0% · Dfc 4.3% · Dsc 4.2%,30.91
+CHL.3.2.6_1,La Araucanía,Malleco,Los Sauces,Csb,13,100.0,11.37,6.55,16.64,1184.13,20.04,1029.25,Csb 100.0%,91.97
+CHL.3.2.7_1,La Araucanía,Malleco,Lumaco,Csb,13,100.0,10.82,6.47,15.58,1287.89,23.94,1005.7,Csb 100.0%,92.91
+CHL.3.1.10_1,La Araucanía,Cautín,Melipeuco,Cfb,10,59.1,6.51,0.49,12.82,3078.01,84.26,986.96,Cfb 59.1% · Cfc 29.7% · ET 11.2%,31.54
+CHL.3.1.11_1,La Araucanía,Cautín,Nueva Imperial,Csb,13,100.0,11.45,7.32,15.89,1237.93,27.48,1024.85,Csb 100.0%,95.88
+CHL.3.1.12_1,La Araucanía,Cautín,Padre Las Casas,Csb,13,51.97,11.75,7.23,16.67,1655.64,40.88,1019.89,Csb 52.0% · Cfb 48.0%,56.38
+CHL.3.1.13_1,La Araucanía,Cautín,Perquenco,Csb,13,96.14,11.39,6.77,16.45,1325.79,31.02,1057.48,Csb 96.1% · Cfb 3.9%,93.06
+CHL.3.1.14_1,La Araucanía,Cautín,Pitrufquén,Csb,13,51.65,11.68,7.17,16.57,1813.04,43.15,1017.17,Csb 51.6% · Cfb 48.4%,57.57
+CHL.3.1.15_1,La Araucanía,Cautín,Pucón,Cfb,10,78.16,8.43,2.58,14.44,3521.0,96.07,960.81,Cfb 78.2% · Cfc 18.1% · ET 3.8%,39.02
+CHL.3.2.8_1,La Araucanía,Malleco,Purén,Csb,13,100.0,10.94,6.38,15.87,1281.79,21.97,1005.06,Csb 100.0%,91.94
+CHL.3.2.9_1,La Araucanía,Malleco,Renaico,Csb,13,100.0,12.92,7.72,18.61,998.13,13.36,1184.33,Csb 100.0%,91.29
+CHL.3.1.16_1,La Araucanía,Cautín,Saavedra,Csb,13,100.0,11.78,8.86,14.88,1478.87,32.67,1044.89,Csb 100.0%,96.31
+CHL.3.1.17_1,La Araucanía,Cautín,Temuco,Csb,13,94.98,11.59,7.04,16.61,1525.82,35.6,1011.32,Csb 95.0% · Cfb 5.0%,91.98
+CHL.3.1.18_1,La Araucanía,Cautín,Teodoro Schmidt,Csb,13,88.46,11.88,8.13,15.91,1497.28,35.13,1028.04,Csb 88.5% · Cfb 11.5%,85.91
+CHL.3.1.19_1,La Araucanía,Cautín,Toltén,Cfb,10,82.24,11.46,7.38,15.86,2010.43,50.07,991.26,Cfb 82.2% · Csb 17.8%,37.84
+CHL.3.2.10_1,La Araucanía,Malleco,Traiguén,Csb,13,100.0,11.55,6.82,16.81,1174.75,22.59,1054.0,Csb 100.0%,94.44
+CHL.3.2.11_1,La Araucanía,Malleco,Victoria,Cfb,10,50.71,10.78,5.94,15.91,1825.02,44.38,1041.75,Cfb 50.7% · Csb 49.3%,53.59
+CHL.3.1.20_1,La Araucanía,Cautín,Vilcún,Cfb,10,91.21,9.8,4.87,14.99,2642.52,77.01,983.45,Cfb 91.2% · Cfc 3.7% · ET 3.2% · Csb 1.8%,29.94
+CHL.3.1.21_1,La Araucanía,Cautín,Villarrica,Cfb,10,98.92,10.84,5.81,16.12,3198.68,88.06,969.52,Cfb 98.9% · Cfc 0.8%,39.66
+CHL.8.3.2_1,Libertador General Bernardo O'Higgins,Colchagua,Chimbarongo,Csb,13,63.05,14.41,8.04,21.15,1087.85,5.68,1189.31,Csb 63.0% · Csa 37.0%,72.87
+CHL.8.3.1_1,Libertador General Bernardo O'Higgins,Colchagua,Chépica,Csb,13,100.0,14.23,7.92,20.81,738.66,1.85,1306.05,Csb 100.0%,84.6
+CHL.8.1.1_1,Libertador General Bernardo O'Higgins,Cachapoal,Codegua,Csb,13,39.2,10.43,2.37,18.27,844.26,5.84,1175.38,Csb 39.2% · Csa 39.2% · ET 13.4% · Dsc 6.2% · Dsb 2.0%,88.77
+CHL.8.1.2_1,Libertador General Bernardo O'Higgins,Cachapoal,Coinco,Csa,12,63.32,15.17,8.5,21.96,535.39,2.27,1234.21,Csa 63.3% · Csb 36.7%,61.25
+CHL.8.1.3_1,Libertador General Bernardo O'Higgins,Cachapoal,Coltauco,Csb,13,57.69,14.6,8.24,21.14,603.8,2.43,1145.65,Csb 57.7% · Csa 42.3%,70.38
+CHL.8.1.4_1,Libertador General Bernardo O'Higgins,Cachapoal,Doñihue,Csa,12,52.62,14.68,8.11,21.36,550.93,2.35,1128.77,Csa 52.6% · Csb 47.4%,70.21
+CHL.8.1.5_1,Libertador General Bernardo O'Higgins,Cachapoal,Graneros,Csa,12,80.37,15.21,8.1,22.29,538.33,2.28,1244.95,Csa 80.4% · Csb 19.6%,85.46
+CHL.8.2.1_1,Libertador General Bernardo O'Higgins,Cardenal Caro,La Estrella,Csb,13,100.0,14.34,8.6,20.04,511.02,0.61,1322.96,Csb 100.0%,88.78
+CHL.8.1.6_1,Libertador General Bernardo O'Higgins,Cachapoal,Las Cabras,Csb,13,96.9,14.69,8.5,20.96,699.27,1.88,1282.46,Csb 96.9% · Csa 3.1%,80.49
+CHL.8.2.2_1,Libertador General Bernardo O'Higgins,Cardenal Caro,Litueche,Csb,13,100.0,13.77,9.0,18.51,585.52,0.63,1313.06,Csb 100.0%,90.35
+CHL.8.3.3_1,Libertador General Bernardo O'Higgins,Colchagua,Lolol,Csb,13,100.0,13.97,8.09,20.04,857.63,1.8,1302.99,Csb 100.0%,94.57
+CHL.8.1.7_1,Libertador General Bernardo O'Higgins,Cachapoal,Machalí,ET,30,47.35,2.73,-5.05,11.16,1481.72,13.15,1058.01,ET 47.4% · Csb 31.8% · Dsc 16.0% · Csa 2.0% · Dsb 1.7% · Csc 0.7%,86.22
+CHL.8.1.8_1,Libertador General Bernardo O'Higgins,Cachapoal,Malloa,Csb,13,51.1,13.73,6.92,20.58,879.17,4.17,1228.63,Csb 51.1% · Csa 48.6%,78.84
+CHL.8.2.3_1,Libertador General Bernardo O'Higgins,Cardenal Caro,Marchigüe,Csb,13,100.0,14.18,8.46,19.91,557.1,0.67,1302.48,Csb 100.0%,89.5
+CHL.8.1.9_1,Libertador General Bernardo O'Higgins,Cachapoal,Mostazal,Csb,13,45.43,9.85,1.91,17.58,781.23,4.72,1165.61,Csb 45.4% · Csa 28.6% · Dsc 13.0% · ET 7.9% · Dsb 5.0%,81.84
+CHL.8.3.4_1,Libertador General Bernardo O'Higgins,Colchagua,Nancagua,Csb,13,100.0,14.69,8.28,21.37,711.91,2.17,1258.19,Csb 100.0%,73.16
+CHL.8.2.4_1,Libertador General Bernardo O'Higgins,Cardenal Caro,Navidad,Csb,13,100.0,13.6,9.67,17.5,650.63,0.66,1293.74,Csb 100.0%,90.89
+CHL.8.1.10_1,Libertador General Bernardo O'Higgins,Cachapoal,Olivar,Csa,12,100.0,15.45,8.52,22.39,575.87,2.45,1276.28,Csa 100.0%,68.33
+CHL.8.3.5_1,Libertador General Bernardo O'Higgins,Colchagua,Palmilla,Csb,13,100.0,14.74,8.29,21.35,605.0,1.28,1320.73,Csb 100.0%,74.57
+CHL.8.2.5_1,Libertador General Bernardo O'Higgins,Cardenal Caro,Paredones,Csb,13,100.0,13.91,8.99,18.98,656.65,1.27,1203.62,Csb 100.0%,93.61
+CHL.8.3.6_1,Libertador General Bernardo O'Higgins,Colchagua,Peralillo,Csb,13,100.0,14.61,8.34,20.98,543.93,0.85,1313.07,Csb 100.0%,84.63
+CHL.8.1.11_1,Libertador General Bernardo O'Higgins,Cachapoal,Peumo,Csb,13,73.63,14.75,8.35,21.33,701.36,2.29,1228.67,Csb 73.6% · Csa 26.4%,67.09
+CHL.8.1.12_1,Libertador General Bernardo O'Higgins,Cachapoal,Pichidegua,Csb,13,98.66,14.87,8.45,21.43,688.65,1.69,1293.63,Csb 98.7% · Csa 1.3%,72.84
+CHL.8.2.6_1,Libertador General Bernardo O'Higgins,Cardenal Caro,Pichilemu,Csb,13,100.0,13.5,8.96,18.12,759.14,1.11,1225.76,Csb 100.0%,93.77
+CHL.8.3.7_1,Libertador General Bernardo O'Higgins,Colchagua,Placilla,Csb,13,80.79,14.68,8.36,21.28,748.94,2.65,1226.37,Csb 80.8% · Csa 19.2%,69.63
+CHL.8.3.8_1,Libertador General Bernardo O'Higgins,Colchagua,Pumanque,Csb,13,100.0,14.14,8.35,20.02,662.38,1.1,1281.49,Csb 100.0%,92.23
+CHL.8.1.13_1,Libertador General Bernardo O'Higgins,Cachapoal,Quinta de Tilcoco,Csa,12,88.13,15.38,8.7,22.21,555.56,2.33,1192.94,Csa 88.1% · Csb 11.9%,64.24
+CHL.8.1.14_1,Libertador General Bernardo O'Higgins,Cachapoal,Rancagua,Csa,12,66.29,14.69,7.95,21.47,565.39,2.28,1215.5,Csa 66.3% · Csb 33.7%,80.57
+CHL.8.1.15_1,Libertador General Bernardo O'Higgins,Cachapoal,Rengo,Csb,13,47.09,10.65,3.6,17.86,1053.75,6.18,1146.59,Csb 47.1% · Csa 34.9% · ET 11.0% · Dsc 5.2% · Csc 1.8%,85.0
+CHL.8.1.16_1,Libertador General Bernardo O'Higgins,Cachapoal,Requínoa,Csb,13,63.24,11.49,4.12,18.82,1019.82,5.85,1167.72,Csb 63.2% · Csa 29.4% · Dsc 4.1% · ET 2.3% · Csc 0.6%,85.89
+CHL.8.3.9_1,Libertador General Bernardo O'Higgins,Colchagua,San Fernando,Csb,13,50.15,5.64,-1.13,12.99,1573.85,13.47,1092.82,Csb 50.2% · ET 33.2% · Csc 7.8% · Dsc 5.9% · Csa 2.7%,85.13
+CHL.8.1.17_1,Libertador General Bernardo O'Higgins,Cachapoal,San Vicente,Csb,13,58.36,14.81,8.35,21.45,655.77,2.05,1260.67,Csb 58.4% · Csa 41.6%,70.52
+CHL.8.3.10_1,Libertador General Bernardo O'Higgins,Colchagua,Santa Cruz,Csb,13,100.0,14.32,7.97,20.86,643.57,1.32,1288.28,Csb 100.0%,83.94
+CHL.9.1.1_1,Los Lagos,Chiloé,Ancud,Cfb,10,100.0,10.98,7.9,14.52,1715.3,64.71,879.92,Cfb 100.0%,40.95
+CHL.9.2.1_1,Los Lagos,Llanquihue,Calbuco,Cfb,10,100.0,11.1,8.07,14.45,1879.96,75.14,924.14,Cfb 100.0%,56.26
+CHL.9.1.2_1,Los Lagos,Chiloé,Castro,Cfb,10,98.51,9.95,6.3,14.0,1740.36,73.13,837.75,Cfb 98.5% · Cfc 1.5%,43.82
+CHL.9.4.1_1,Los Lagos,Palena,Chaitén,Cfb,10,57.86,7.3,2.7,12.14,4495.58,206.13,806.11,Cfb 57.9% · Cfc 23.3% · ET 18.9%,79.55
+CHL.9.1.3_1,Los Lagos,Chiloé,Chonchi,Cfb,10,99.3,10.18,6.75,13.91,1748.94,77.31,783.92,Cfb 99.3% · Cfc 0.7%,58.94
+CHL.9.2.2_1,Los Lagos,Llanquihue,Cochamó,Cfb,10,50.63,6.38,0.87,12.19,3038.8,123.19,873.0,Cfb 50.6% · Cfc 26.8% · ET 22.5%,55.85
+CHL.9.1.4_1,Los Lagos,Chiloé,Curaco de Vélez,Cfb,10,100.0,10.66,7.42,14.29,1545.22,64.59,860.32,Cfb 100.0%,46.99
+CHL.9.1.5_1,Los Lagos,Chiloé,Dalcahue,Cfb,10,99.38,9.74,6.19,13.74,2028.88,83.45,822.72,Cfb 99.4% · Cfc 0.6%,49.27
+CHL.9.2.3_1,Los Lagos,Llanquihue,Fresia,Cfb,10,99.95,10.15,6.2,14.54,1595.1,60.33,880.94,Cfb 99.9%,24.78
+CHL.9.2.4_1,Los Lagos,Llanquihue,Frutillar,Cfb,10,100.0,11.17,7.18,15.42,1459.04,55.93,992.81,Cfb 100.0%,25.09
+CHL.9.4.2_1,Los Lagos,Palena,Futaleufú,Cfb,10,41.33,5.37,-0.07,11.29,3053.48,122.93,839.95,Cfb 41.3% · ET 36.0% · Cfc 22.7%,53.44
+CHL.9.4.3_1,Los Lagos,Palena,Hualaihué,Cfb,10,50.14,6.69,1.98,11.82,4448.37,191.74,824.69,Cfb 50.1% · Cfc 26.3% · ET 23.6%,78.42
+CHL.9.2.5_1,Los Lagos,Llanquihue,Llanquihue,Cfb,10,100.0,11.05,7.12,15.23,1537.88,61.89,980.31,Cfb 100.0%,36.56
+CHL.9.2.6_1,Los Lagos,Llanquihue,Los Muermos,Cfb,10,100.0,10.67,6.83,14.88,1492.39,59.17,920.86,Cfb 100.0%,27.27
+CHL.9.2.7_1,Los Lagos,Llanquihue,Maullín,Cfb,10,100.0,11.35,7.9,15.1,1494.35,57.05,933.13,Cfb 100.0%,30.14
+CHL.9.3.1_1,Los Lagos,Osorno,Osorno,Csb,13,63.31,11.2,6.89,15.88,1293.09,39.4,964.07,Csb 63.3% · Cfb 36.7%,62.58
+CHL.9.4.4_1,Los Lagos,Palena,Palena,ET,30,38.94,5.24,-0.21,11.22,2796.53,118.13,811.56,ET 38.9% · Cfb 36.3% · Cfc 24.8%,54.75
+CHL.9.2.8_1,Los Lagos,Llanquihue,Puerto Montt,Cfb,10,85.51,9.72,5.66,13.85,2907.99,130.11,864.73,Cfb 85.5% · Cfc 13.6% · ET 0.9%,72.38
+CHL.9.3.2_1,Los Lagos,Osorno,Puerto Octay,Cfb,10,90.81,10.06,5.59,14.67,2723.65,109.46,889.97,Cfb 90.8% · Cfc 7.7% · ET 1.4%,61.51
+CHL.9.2.9_1,Los Lagos,Llanquihue,Puerto Varas,Cfb,10,71.51,8.41,3.51,13.55,3060.47,121.71,894.46,Cfb 71.5% · Cfc 19.9% · ET 8.5%,64.7
+CHL.9.1.6_1,Los Lagos,Chiloé,Puqueldón,Cfb,10,100.0,10.76,7.5,14.31,1402.12,60.15,821.78,Cfb 100.0%,41.97
+CHL.9.3.3_1,Los Lagos,Osorno,Purranque,Cfb,10,96.94,10.15,6.19,14.59,1715.51,59.38,890.93,Cfb 96.9% · Csb 2.6%,22.91
+CHL.9.3.4_1,Los Lagos,Osorno,Puyehue,Cfb,10,75.42,8.91,4.03,13.96,3026.91,111.09,873.68,Cfb 75.4% · Cfc 20.0% · ET 4.5%,57.65
+CHL.9.1.7_1,Los Lagos,Chiloé,Queilén,Cfb,10,100.0,10.4,7.85,13.25,1610.46,72.03,765.0,Cfb 100.0%,62.79
+CHL.9.1.8_1,Los Lagos,Chiloé,Quellón,Cfb,10,99.87,10.25,7.5,13.34,1757.69,84.61,775.7,Cfb 99.9%,73.37
+CHL.9.1.9_1,Los Lagos,Chiloé,Quemchi,Cfb,10,100.0,10.75,8.13,13.83,1702.98,66.06,867.9,Cfb 100.0%,45.74
+CHL.9.1.10_1,Los Lagos,Chiloé,Quinchao,Cfb,10,100.0,10.77,8.42,13.5,1739.75,73.39,873.37,Cfb 100.0%,61.66
+CHL.9.3.5_1,Los Lagos,Osorno,Río Negro,Cfb,10,58.03,10.25,6.32,14.68,1739.06,55.06,907.18,Cfb 58.0% · Csb 41.2% · Cfc 0.8%,54.28
+CHL.9.3.6_1,Los Lagos,Osorno,San Juan de la Costa,Cfb,10,78.52,10.02,6.48,14.05,2073.88,61.06,899.04,Cfb 78.5% · Csb 19.4% · Cfc 2.0%,41.06
+CHL.9.3.7_1,Los Lagos,Osorno,San Pablo,Csb,13,93.07,11.25,6.91,15.99,1266.88,34.53,957.87,Csb 93.1% · Cfb 6.9%,86.7
+CHL.10.2.1_1,Los Ríos,Valdivia,Corral,Cfb,10,92.3,10.45,6.58,14.82,2213.45,56.01,946.6,Cfb 92.3% · Csb 7.7%,27.75
+CHL.10.1.1_1,Los Ríos,Ranco,Futrono,Cfb,10,71.22,8.2,2.64,13.74,3343.5,108.47,888.56,Cfb 71.2% · Cfc 23.1% · ET 5.7%,53.9
+CHL.10.1.2_1,Los Ríos,Ranco,La Unión,Cfb,10,69.41,10.5,6.4,15.05,2003.89,55.41,928.42,Cfb 69.4% · Csb 30.5%,47.18
+CHL.10.1.3_1,Los Ríos,Ranco,Lago Ranco,Cfb,10,74.71,8.73,3.41,14.11,2977.93,99.44,914.38,Cfb 74.7% · Cfc 17.1% · ET 8.2%,47.79
+CHL.10.2.2_1,Los Ríos,Valdivia,Lanco,Cfb,10,100.0,10.79,6.13,15.72,2306.53,60.39,940.92,Cfb 100.0%,24.11
+CHL.10.2.3_1,Los Ríos,Valdivia,Los Lagos,Cfb,10,85.0,10.19,5.35,15.18,2566.64,75.88,927.59,Cfb 85.0% · Csb 9.2% · Cfc 5.0% · ET 0.8%,41.27
+CHL.10.2.5_1,Los Ríos,Valdivia,Mariquina,Cfb,10,92.57,11.2,6.96,15.78,1940.56,50.53,967.47,Cfb 92.6% · Csb 7.4%,22.91
+CHL.10.2.4_1,Los Ríos,Valdivia,Máfil,Cfb,10,72.21,11.42,6.82,16.39,1865.72,48.36,946.6,Cfb 72.2% · Csb 27.8%,36.34
+CHL.10.2.6_1,Los Ríos,Valdivia,Paillaco,Cfb,10,70.56,11.0,6.49,15.85,1692.6,47.09,952.94,Cfb 70.6% · Csb 29.4%,37.48
+CHL.10.2.7_1,Los Ríos,Valdivia,Panguipulli,Cfb,10,82.28,8.67,3.04,14.4,3357.63,92.47,924.9,Cfb 82.3% · Cfc 13.6% · ET 4.1%,43.07
+CHL.10.1.4_1,Los Ríos,Ranco,Río Bueno,Cfb,10,77.1,9.75,5.1,14.62,2643.36,94.91,909.81,Cfb 77.1% · Csb 10.0% · Cfc 9.1% · ET 3.7%,54.18
+CHL.10.2.8_1,Los Ríos,Valdivia,Valdivia,Cfb,10,59.98,11.24,7.16,15.77,1816.77,44.52,956.29,Cfb 60.0% · Csb 40.0%,42.85
+CHL.11.1.1_1,Magallanes y de la Antártica Chilena,Antártica Chilena,Cabo de Hornos,ET,30,97.51,3.43,0.19,6.69,2075.28,136.93,631.06,ET 97.5% · EF 1.8% · Cfc 0.6%,95.87
+CHL.11.2.1_1,Magallanes y de la Antártica Chilena,Magallanes,Laguna Blanca,Cfc,11,64.0,5.62,0.57,10.06,479.34,31.26,784.71,Cfc 64.0% · ET 36.0%,43.24
+CHL.11.4.1_1,Magallanes y de la Antártica Chilena,Última Esperanza,Natales,ET,30,76.95,3.73,0.01,7.42,6226.07,421.93,623.54,ET 76.9% · Cfc 16.4% · EF 6.0% · Cfb 0.7%,79.8
+CHL.11.3.1_1,Magallanes y de la Antártica Chilena,Tierra del Fuego,Porvenir,Cfc,11,54.22,6.15,1.76,10.13,514.72,31.35,758.72,Cfc 54.2% · ET 44.1% · Cfb 0.9% · BSk 0.7%,49.21
+CHL.11.3.2_1,Magallanes y de la Antártica Chilena,Tierra del Fuego,Primavera,Cfc,11,82.15,6.81,2.39,10.88,356.66,19.85,810.46,Cfc 82.2% · Cfb 9.4% · ET 4.9% · BSk 3.5%,27.24
+CHL.11.2.2_1,Magallanes y de la Antártica Chilena,Magallanes,Punta Arenas,ET,30,93.78,4.79,1.47,7.94,2153.74,141.94,649.77,ET 93.8% · Cfc 6.2%,90.11
+CHL.11.2.3_1,Magallanes y de la Antártica Chilena,Magallanes,Río Verde,ET,30,90.59,4.08,-0.0,7.87,2423.2,164.39,620.03,ET 90.6% · Cfc 9.3%,82.88
+CHL.11.2.4_1,Magallanes y de la Antártica Chilena,Magallanes,San Gregorio,Cfc,11,77.23,6.56,1.52,11.1,378.65,22.35,861.2,Cfc 77.2% · Cfb 15.7% · ET 4.9% · BSk 2.1%,32.79
+CHL.11.3.3_1,Magallanes y de la Antártica Chilena,Tierra del Fuego,Timaukel,ET,30,94.63,3.62,-0.49,7.36,1576.47,106.09,615.56,ET 94.6% · Cfc 3.8% · EF 1.6%,86.12
+CHL.11.4.2_1,Magallanes y de la Antártica Chilena,Última Esperanza,Torres del Paine,ET,30,66.24,3.06,-1.7,7.77,2435.76,158.71,734.04,ET 66.2% · Cfc 26.0% · Cfb 6.5% · EF 1.2%,67.72
+CHL.12.1.1_1,Maule,Cauquenes,Cauquenes,Csb,13,100.0,13.32,8.09,19.14,737.33,4.41,1232.29,Csb 100.0%,91.72
+CHL.12.1.2_1,Maule,Cauquenes,Chanco,Csb,13,100.0,12.6,9.01,16.62,1012.6,5.63,1150.5,Csb 100.0%,93.33
+CHL.12.3.1_1,Maule,Linares,Colbún,Csb,13,56.0,6.41,-0.65,14.03,1913.05,19.46,1145.24,Csb 56.0% · Dsc 23.4% · ET 13.2% · Csc 6.9%,78.8
+CHL.12.4.1_1,Maule,Talca,Constitución,Csb,13,100.0,13.24,8.87,18.09,829.8,3.18,1201.38,Csb 100.0%,93.92
+CHL.12.4.2_1,Maule,Talca,Curepto,Csb,13,100.0,13.73,8.23,19.66,694.34,1.93,1223.54,Csb 100.0%,91.72
+CHL.12.2.1_1,Maule,Curicó,Curicó,Csb,13,72.24,8.99,2.56,15.96,1713.86,14.22,1129.05,Csb 72.2% · ET 17.1% · Dsc 5.8% · Csc 4.9%,85.37
+CHL.12.4.3_1,Maule,Talca,Empedrado,Csb,13,100.0,12.65,7.82,18.02,807.89,3.86,1180.0,Csb 100.0%,92.81
+CHL.12.2.2_1,Maule,Curicó,Hualañé,Csb,13,100.0,14.03,8.15,20.23,744.89,1.89,1251.22,Csb 100.0%,92.16
+CHL.12.2.3_1,Maule,Curicó,Licantén,Csb,13,100.0,13.55,9.14,18.19,745.1,2.04,1163.43,Csb 100.0%,93.41
+CHL.12.3.2_1,Maule,Linares,Linares,Csb,13,82.17,10.34,4.01,17.07,2048.19,16.19,1141.61,Csb 82.2% · Csc 9.4% · ET 5.5% · Dsc 2.9%,89.17
+CHL.12.3.3_1,Maule,Linares,Longaví,Csb,13,87.72,11.26,5.05,17.83,2001.11,16.13,1152.22,Csb 87.7% · Csc 8.0% · ET 3.2% · Dsc 1.0%,88.73
+CHL.12.4.4_1,Maule,Talca,Maule,Csb,13,100.0,14.43,8.46,20.96,781.82,3.47,1255.96,Csb 100.0%,89.12
+CHL.12.2.4_1,Maule,Curicó,Molina,Csb,13,64.0,8.12,1.5,15.18,1841.62,16.43,1159.29,Csb 64.0% · ET 18.4% · Dsc 10.7% · Csc 6.9%,84.14
+CHL.12.3.4_1,Maule,Linares,Parral,Csb,13,94.27,12.01,6.0,18.4,1818.39,15.07,1176.45,Csb 94.3% · Csc 5.4%,89.51
+CHL.12.4.5_1,Maule,Talca,Pelarco,Csb,13,100.0,14.39,8.22,20.93,1290.22,7.0,1191.47,Csb 100.0%,92.0
+CHL.12.1.3_1,Maule,Cauquenes,Pelluhue,Csb,13,100.0,12.19,8.83,16.0,1193.24,7.95,1182.98,Csb 100.0%,93.33
+CHL.12.4.6_1,Maule,Talca,Pencahue,Csb,13,100.0,13.96,7.86,20.64,713.92,2.68,1223.43,Csb 100.0%,87.36
+CHL.12.2.5_1,Maule,Curicó,Rauco,Csb,13,100.0,14.16,7.92,20.74,804.85,2.32,1259.43,Csb 100.0%,88.49
+CHL.12.3.5_1,Maule,Linares,Retiro,Csb,13,100.0,14.14,8.27,20.54,972.25,5.97,1251.7,Csb 100.0%,90.58
+CHL.12.2.6_1,Maule,Curicó,Romeral,Csb,13,59.09,7.01,0.46,14.29,1773.24,15.82,1124.53,Csb 59.1% · ET 22.3% · Csc 9.3% · Dsc 9.3%,83.53
+CHL.12.4.7_1,Maule,Talca,Río Claro,Csb,13,100.0,14.27,8.12,20.74,1247.85,6.8,1214.21,Csb 100.0%,93.46
+CHL.12.2.7_1,Maule,Curicó,Sagrada Familia,Csb,13,100.0,14.35,8.12,20.99,791.4,2.47,1287.38,Csb 100.0%,85.25
+CHL.12.4.8_1,Maule,Talca,San Clemente,Csb,13,51.5,6.36,-0.78,13.92,1796.95,17.96,1120.32,Csb 51.5% · Dsc 22.4% · ET 22.4% · Csc 3.3%,83.46
+CHL.12.3.6_1,Maule,Linares,San Javier,Csb,13,100.0,13.89,7.94,20.42,729.26,3.37,1244.98,Csb 100.0%,90.08
+CHL.12.4.9_1,Maule,Talca,San Rafael,Csb,13,100.0,14.63,8.46,21.28,850.95,3.55,1246.24,Csb 100.0%,78.05
+CHL.12.4.10_1,Maule,Talca,Talca,Csb,13,100.0,14.56,8.51,21.13,830.5,3.6,1227.37,Csb 100.0%,87.31
+CHL.12.2.8_1,Maule,Curicó,Teno,Csb,13,93.86,13.31,7.0,20.04,1199.06,6.97,1177.82,Csb 93.9% · Csa 4.4% · Csc 1.6%,83.38
+CHL.12.2.9_1,Maule,Curicó,Vichuquén,Csb,13,100.0,13.64,9.19,18.29,641.43,1.51,1199.76,Csb 100.0%,92.36
+CHL.12.3.7_1,Maule,Linares,Villa Alegre,Csb,13,100.0,14.44,8.44,20.96,871.41,4.5,1257.86,Csb 100.0%,90.74
+CHL.12.3.8_1,Maule,Linares,Yerbas Buenas,Csb,13,100.0,14.3,8.18,20.88,1348.57,7.33,1225.6,Csb 100.0%,94.37
+CHL.14.4.1_1,Metropolitana de Santiago,Melipilla,Alhué,Csb,13,80.91,13.69,7.6,19.96,714.07,2.57,1191.82,Csb 80.9% · Csa 19.1%,82.71
+CHL.14.3.1_1,Metropolitana de Santiago,Maipo,Buin,Csa,12,84.77,15.7,8.49,22.7,438.68,1.56,1244.12,Csa 84.8% · Csb 9.3% · BSk 6.0%,64.67
+CHL.14.3.2_1,Metropolitana de Santiago,Maipo,Calera de Tango,Csa,12,89.42,15.64,8.84,22.23,416.09,1.47,1278.53,Csa 89.4% · Csb 10.6%,52.5
+CHL.14.5.1_1,Metropolitana de Santiago,Santiago,Cerrillos,Csa,12,100.0,15.81,8.89,22.36,434.97,1.76,1192.32,Csa 100.0%,61.75
+CHL.14.5.2_1,Metropolitana de Santiago,Santiago,Cerro Navia,Csa,12,93.33,16.1,9.42,22.54,376.72,1.76,1196.0,Csa 93.3% · BSk 6.7%,46.22
+CHL.14.1.1_1,Metropolitana de Santiago,Chacabuco,Colina,Csb,13,48.08,13.03,5.98,19.8,479.41,3.91,1194.34,Csb 48.1% · Csa 41.6% · ET 3.9% · Dsc 3.0% · BSk 2.9%,67.68
+CHL.14.5.3_1,Metropolitana de Santiago,Santiago,Conchalí,Csa,12,100.0,16.32,9.4,22.9,470.25,2.24,1175.63,Csa 100.0%,76.67
+CHL.14.4.2_1,Metropolitana de Santiago,Melipilla,Curacaví,Csb,13,89.18,14.23,7.98,20.37,460.33,1.54,1221.67,Csb 89.2% · Csa 10.8%,67.14
+CHL.14.5.4_1,Metropolitana de Santiago,Santiago,El Bosque,Csa,12,100.0,15.39,8.21,22.14,471.4,1.72,1175.72,Csa 100.0%,50.33
+CHL.14.6.1_1,Metropolitana de Santiago,Talagante,El Monte,Csb,13,63.53,15.18,8.61,21.67,438.6,1.18,1210.71,Csb 63.5% · Csa 36.5%,52.02
+CHL.14.5.5_1,Metropolitana de Santiago,Santiago,Estación Central,Csa,12,100.0,15.93,9.0,22.49,448.65,1.91,1164.5,Csa 100.0%,65.24
+CHL.14.5.6_1,Metropolitana de Santiago,Santiago,Huechuraba,Csa,12,63.49,15.45,8.43,22.05,513.99,2.65,1132.4,Csa 63.5% · Csb 36.5%,75.29
+CHL.14.5.7_1,Metropolitana de Santiago,Santiago,Independencia,Csa,12,100.0,16.04,9.01,22.66,493.1,2.19,1157.83,Csa 100.0%,73.06
+CHL.14.6.2_1,Metropolitana de Santiago,Talagante,Isla de Maipo,BSk,6,37.46,15.39,8.7,22.05,380.55,1.08,1254.75,BSk 37.5% · Csb 34.5% · Csa 28.1%,55.87
+CHL.14.5.8_1,Metropolitana de Santiago,Santiago,La Cisterna,Csa,12,100.0,15.51,8.29,22.25,485.58,1.9,1150.35,Csa 100.0%,61.78
+CHL.14.5.9_1,Metropolitana de Santiago,Santiago,La Florida,Csa,12,50.0,12.53,4.78,19.62,576.75,3.25,1143.45,Csa 50.0% · Csb 45.0% · Dsc 3.0% · ET 2.0%,72.57
+CHL.14.5.10_1,Metropolitana de Santiago,Santiago,La Granja,Csa,12,100.0,15.38,7.9,22.27,529.06,2.12,1128.06,Csa 100.0%,61.33
+CHL.14.5.11_1,Metropolitana de Santiago,Santiago,La Pintana,Csa,12,100.0,15.16,7.7,22.1,513.82,1.97,1166.92,Csa 100.0%,50.41
+CHL.14.5.12_1,Metropolitana de Santiago,Santiago,La Reina,Csa,12,68.97,14.92,7.24,21.87,516.96,3.06,1121.97,Csa 69.0% · Csb 31.0%,74.71
+CHL.14.1.2_1,Metropolitana de Santiago,Chacabuco,Lampa,BSk,6,55.77,15.29,8.85,21.7,319.59,1.67,1247.89,BSk 55.8% · Csb 35.7% · Csa 8.5%,58.6
+CHL.14.5.13_1,Metropolitana de Santiago,Santiago,Las Condes,Csb,13,65.94,11.76,4.13,18.76,565.04,4.16,1145.92,Csb 65.9% · Csa 25.4% · Dsc 5.8% · ET 2.2% · Csc 0.7%,74.9
+CHL.14.5.14_1,Metropolitana de Santiago,Santiago,Lo Barnechea,Csb,13,50.02,4.66,-3.02,12.31,785.6,11.47,1081.57,Csb 50.0% · ET 33.0% · Dsc 14.5% · EF 1.0% · Dsb 0.8% · Csc 0.7%,81.96
+CHL.14.5.15_1,Metropolitana de Santiago,Santiago,Lo Espejo,Csa,12,100.0,15.63,8.59,22.27,458.18,1.78,1171.15,Csa 100.0%,63.06
+CHL.14.5.16_1,Metropolitana de Santiago,Santiago,Lo Prado,Csa,12,100.0,15.99,9.22,22.48,412.32,1.84,1172.78,Csa 100.0%,56.0
+CHL.14.5.17_1,Metropolitana de Santiago,Santiago,Macul,Csa,12,100.0,15.71,8.19,22.6,523.45,2.24,1111.2,Csa 100.0%,78.63
+CHL.14.5.18_1,Metropolitana de Santiago,Santiago,Maipú,Csa,12,46.07,15.56,8.92,21.98,342.01,1.37,1245.73,Csa 46.1% · BSk 29.8% · Csb 24.1%,44.61
+CHL.14.4.3_1,Metropolitana de Santiago,Melipilla,María Pinto,Csb,13,97.65,14.36,8.68,19.85,381.57,0.84,1229.17,Csb 97.7% · BSk 2.3%,59.52
+CHL.14.4.4_1,Metropolitana de Santiago,Melipilla,Melipilla,Csb,13,97.88,14.54,8.65,20.36,546.98,1.29,1240.63,Csb 97.9% · Csa 2.1%,75.04
+CHL.14.6.3_1,Metropolitana de Santiago,Talagante,Padre Hurtado,Csa,12,74.1,15.51,8.84,22.0,371.54,1.31,1230.31,Csa 74.1% · Csb 25.9%,39.46
+CHL.14.3.3_1,Metropolitana de Santiago,Maipo,Paine,Csa,12,57.0,14.35,7.26,21.33,527.87,1.98,1225.17,Csa 57.0% · Csb 41.6% · Dsc 1.1%,74.16
+CHL.14.5.20_1,Metropolitana de Santiago,Santiago,Pedro Aguirre Cerda,Csa,12,100.0,15.78,8.68,22.44,475.29,1.94,1153.95,Csa 100.0%,69.49
+CHL.14.6.4_1,Metropolitana de Santiago,Talagante,Peñaflor,Csa,12,82.47,15.56,8.83,22.16,398.61,1.25,1219.52,Csa 82.5% · Csb 17.5%,47.32
+CHL.14.5.21_1,Metropolitana de Santiago,Santiago,Peñalolén,Csb,13,54.05,12.94,5.2,19.98,553.03,3.35,1117.84,Csb 54.1% · Csa 41.9% · Dsc 2.7% · ET 1.4%,75.72
+CHL.14.2.1_1,Metropolitana de Santiago,Cordillera,Pirque,Csb,13,66.82,11.14,2.96,18.79,742.5,4.07,1156.26,Csb 66.8% · Csa 24.4% · Dsc 4.6% · Dsb 3.7%,77.61
+CHL.14.5.22_1,Metropolitana de Santiago,Santiago,Providencia,Csa,12,95.24,15.63,8.3,22.4,534.98,2.46,1110.96,Csa 95.2% · Csb 4.8%,72.22
+CHL.14.5.23_1,Metropolitana de Santiago,Santiago,Pudahuel,BSk,6,49.65,15.24,8.74,21.6,323.66,1.42,1266.13,BSk 49.6% · Csb 37.4% · Csa 12.9%,54.13
+CHL.14.2.2_1,Metropolitana de Santiago,Cordillera,Puente Alto,Csa,12,65.03,14.38,6.52,21.57,562.57,2.72,1127.33,Csa 65.0% · Csb 35.0%,60.9
+CHL.14.5.24_1,Metropolitana de Santiago,Santiago,Quilicura,Csa,12,82.28,16.39,9.76,22.84,392.48,2.03,1267.15,Csa 82.3% · BSk 15.2% · Csb 2.5%,57.6
+CHL.14.5.25_1,Metropolitana de Santiago,Santiago,Quinta Normal,Csa,12,100.0,16.03,9.17,22.57,455.96,2.06,1167.3,Csa 100.0%,67.29
+CHL.14.5.26_1,Metropolitana de Santiago,Santiago,Recoleta,Csa,12,95.45,16.06,8.9,22.74,504.38,2.3,1161.12,Csa 95.5% · Csb 4.5%,73.64
+CHL.14.5.27_1,Metropolitana de Santiago,Santiago,Renca,Csa,12,81.82,16.11,9.41,22.57,400.64,1.91,1218.27,Csa 81.8% · BSk 15.2% · Csb 3.0%,55.86
+CHL.14.3.4_1,Metropolitana de Santiago,Maipo,San Bernardo,Csa,12,89.77,15.44,8.4,22.18,449.77,1.6,1246.88,Csa 89.8% · Csb 10.2%,53.95
+CHL.14.5.28_1,Metropolitana de Santiago,Santiago,San Joaquín,Csa,12,100.0,15.68,8.29,22.5,519.58,2.13,1127.11,Csa 100.0%,73.1
+CHL.14.2.3_1,Metropolitana de Santiago,Cordillera,San José de Maipo,ET,30,62.33,-0.56,-8.6,8.36,1248.11,20.07,1023.76,ET 62.3% · Csb 17.3% · Dsc 14.1% · EF 3.9% · Dsb 2.2%,86.98
+CHL.14.5.29_1,Metropolitana de Santiago,Santiago,San Miguel,Csa,12,100.0,15.69,8.44,22.43,500.25,2.05,1139.39,Csa 100.0%,68.33
+CHL.14.4.5_1,Metropolitana de Santiago,Melipilla,San Pedro,Csb,13,100.0,14.43,8.88,19.89,555.28,0.86,1315.7,Csb 100.0%,85.96
+CHL.14.5.30_1,Metropolitana de Santiago,Santiago,San Ramón,Csa,12,100.0,15.39,8.03,22.22,509.8,1.98,1138.43,Csa 100.0%,56.67
+CHL.14.5.31_1,Metropolitana de Santiago,Santiago,Santiago,Csa,12,100.0,15.85,8.7,22.52,505.44,2.15,1137.64,Csa 100.0%,70.86
+CHL.14.6.5_1,Metropolitana de Santiago,Talagante,Talagante,Csa,12,69.5,15.69,8.88,22.41,349.46,1.09,1256.67,Csa 69.5% · BSk 22.0% · Csb 8.5%,42.54
+CHL.14.1.3_1,Metropolitana de Santiago,Chacabuco,Tiltil,BSk,6,57.26,15.22,8.76,21.57,311.35,1.76,1258.67,BSk 57.3% · Csb 37.6% · Csa 5.2%,58.1
+CHL.14.5.32_1,Metropolitana de Santiago,Santiago,Vitacura,Csa,12,63.41,15.02,7.64,21.78,529.94,3.1,1073.12,Csa 63.4% · Csb 36.6%,65.29
+CHL.14.5.19_1,Metropolitana de Santiago,Santiago,Ñuñoa,Csa,12,100.0,15.75,8.28,22.59,527.35,2.36,1107.88,Csa 100.0%,78.41
+CHL.15.1.1_1,Tarapacá,Iquique,Alto Hospicio,BWk,8,95.94,17.62,14.89,20.41,17.38,0.77,1505.47,BWk 95.9% · BWh 4.1%,80.03
+CHL.15.1.2_1,Tarapacá,Tamarugal,Camiña,BWk,8,37.46,14.48,12.79,15.65,207.38,0.56,1382.24,BWk 37.5% · BWh 29.9% · BSk 19.1% · ET 12.6% · Cwc 0.9%,74.87
+CHL.15.1.3_1,Tarapacá,Tamarugal,Colchane,ET,30,64.11,5.48,2.47,7.63,435.38,2.13,1307.44,ET 64.1% · BSk 35.8%,65.94
+CHL.15.1.4_1,Tarapacá,Tamarugal,Huara,BWk,8,42.24,15.83,13.78,17.43,120.45,0.72,1459.16,BWk 42.2% · BWh 38.1% · BSk 10.0% · ET 9.7%,85.22
+CHL.15.1.5_1,Tarapacá,Iquique,Iquique,BWk,8,100.0,17.68,14.39,22.11,22.98,1.0,1521.23,BWk 100.0%,68.89
+CHL.15.1.6_1,Tarapacá,Tamarugal,Pica,BSk,6,52.32,8.16,5.32,10.09,269.51,2.27,1331.19,BSk 52.3% · ET 21.8% · BWk 13.8% · BWh 12.1%,67.22
+CHL.15.1.7_1,Tarapacá,Tamarugal,Pozo Almonte,BWh,7,55.14,17.59,14.88,19.77,51.45,0.43,1519.73,BWh 55.1% · BWk 39.4% · BSk 4.8% · ET 0.7%,91.04
+CHL.16.5.1_1,Valparaíso,San Antonio,Algarrobo,Csb,13,100.0,13.17,10.22,16.24,669.81,0.88,1214.25,Csb 100.0%,84.71
+CHL.16.3.1_1,Valparaíso,Petorca,Cabildo,Csb,13,64.01,12.7,5.88,19.02,418.32,5.25,1210.48,Csb 64.0% · BSk 14.9% · Csa 11.1% · ET 4.1% · Dsc 3.9% · BSh 1.4%,59.71
+CHL.16.4.1_1,Valparaíso,Quillota,Calera,Csb,13,100.0,14.65,9.29,19.69,484.1,1.3,1248.51,Csb 100.0%,83.46
+CHL.16.2.1_1,Valparaíso,Los Andes,Calle Larga,Csb,13,73.35,11.57,4.14,18.53,476.22,4.42,1226.8,Csb 73.3% · Csa 12.4% · BSk 9.0% · Dsc 2.9% · ET 1.6% · Dsb 0.7%,69.52
+CHL.16.5.2_1,Valparaíso,San Antonio,Cartagena,Csb,13,100.0,13.49,9.23,17.65,544.37,0.69,1235.36,Csb 100.0%,87.31
+CHL.16.7.1_1,Valparaíso,Valparaíso,Casablanca,Csb,13,100.0,13.42,9.25,17.59,582.1,0.95,1244.98,Csb 100.0%,83.88
+CHL.16.6.1_1,Valparaíso,San Felipe,Catemu,Csb,13,55.9,14.19,8.14,19.88,316.06,1.52,1216.4,Csb 55.9% · BSk 41.5% · Csa 2.6%,59.52
+CHL.16.7.2_1,Valparaíso,Valparaíso,Concón,Csb,13,100.0,14.06,10.49,17.66,444.88,0.88,1296.54,Csb 100.0%,77.91
+CHL.16.5.3_1,Valparaíso,San Antonio,El Quisco,Csb,13,100.0,13.22,10.65,15.96,637.94,0.82,1171.28,Csb 100.0%,81.35
+CHL.16.5.4_1,Valparaíso,San Antonio,El Tabo,Csb,13,100.0,13.32,10.18,16.49,649.36,0.79,1174.72,Csb 100.0%,85.0
+CHL.16.4.2_1,Valparaíso,Quillota,Hijuelas,Csb,13,96.53,14.66,8.81,20.24,482.54,1.68,1246.81,Csb 96.5% · Csa 3.5%,69.25
+CHL.16.4.3_1,Valparaíso,Quillota,La Cruz,Csb,13,100.0,14.52,9.49,19.27,563.7,1.17,1231.45,Csb 100.0%,85.35
+CHL.16.3.2_1,Valparaíso,Petorca,La Ligua,Csb,13,100.0,14.65,10.33,18.97,445.8,1.44,1228.65,Csb 100.0%,74.78
+CHL.16.8.1_1,Valparaíso,Marga Marga,Limache,Csb,13,100.0,14.33,9.38,19.17,507.08,1.13,1277.72,Csb 100.0%,77.82
+CHL.16.6.2_1,Valparaíso,San Felipe,Llaillay,Csb,13,47.49,15.37,8.94,21.51,335.12,1.66,1322.76,Csb 47.5% · BSk 45.0% · Csa 7.5%,55.14
+CHL.16.2.2_1,Valparaíso,Los Andes,Los Andes,ET,30,63.17,0.85,-6.97,9.1,987.79,19.37,1026.26,ET 63.2% · Csb 21.6% · Dsc 10.5% · EF 1.7% · BSk 1.6% · Csa 0.9%,85.2
+CHL.16.4.4_1,Valparaíso,Quillota,Nogales,Csb,13,100.0,13.97,8.86,18.83,460.67,1.15,1225.17,Csb 100.0%,81.13
+CHL.16.8.2_1,Valparaíso,Marga Marga,Olmué,Csb,13,98.75,14.33,8.34,20.17,489.15,1.75,1223.54,Csb 98.7% · Csa 1.3%,70.44
+CHL.16.6.3_1,Valparaíso,San Felipe,Panquehue,BSk,6,80.24,16.35,9.73,22.57,283.79,1.63,1355.1,BSk 80.2% · Csb 19.8%,53.66
+CHL.16.3.3_1,Valparaíso,Petorca,Papudo,Csb,13,100.0,15.12,11.52,18.89,405.08,0.99,1256.46,Csb 100.0%,66.23
+CHL.16.3.4_1,Valparaíso,Petorca,Petorca,Csb,13,70.79,11.59,4.69,17.79,399.62,4.92,1218.29,Csb 70.8% · BSk 13.5% · Dsc 6.5% · ET 3.5% · Csa 3.5% · Dsb 1.3% · BSh 0.6%,59.26
+CHL.16.7.4_1,Valparaíso,Valparaíso,Puchuncaví,Csb,13,100.0,14.22,10.23,18.09,546.66,0.94,1226.46,Csb 100.0%,82.04
+CHL.16.6.4_1,Valparaíso,San Felipe,Putaendo,Csb,13,52.08,6.72,-0.64,13.96,605.42,13.76,1116.12,Csb 52.1% · ET 30.1% · Dsc 9.0% · Csa 5.1% · BSk 2.2% · Csc 1.2%,69.74
+CHL.16.4.5_1,Valparaíso,Quillota,Quillota,Csb,13,100.0,14.41,9.57,19.06,520.86,1.16,1224.1,Csb 100.0%,82.01
+CHL.16.8.3_1,Valparaíso,Marga Marga,Quilpué,Csb,13,100.0,13.54,8.36,18.68,499.93,1.33,1277.68,Csb 100.0%,79.08
+CHL.16.7.5_1,Valparaíso,Valparaíso,Quintero,Csb,13,100.0,14.09,10.68,17.48,493.07,0.97,1228.62,Csb 100.0%,78.99
+CHL.16.2.3_1,Valparaíso,Los Andes,Rinconada,Csb,13,50.87,15.23,8.36,21.73,419.12,2.72,1277.52,Csb 50.9% · Csa 39.1% · BSk 10.1%,60.86
+CHL.16.5.5_1,Valparaíso,San Antonio,San Antonio,Csb,13,100.0,13.82,9.27,18.22,532.61,0.58,1254.89,Csb 100.0%,86.13
+CHL.16.2.4_1,Valparaíso,Los Andes,San Esteban,ET,30,49.15,3.59,-3.95,11.34,723.38,16.78,1064.64,ET 49.1% · Csb 32.5% · Dsc 12.2% · BSk 4.2% · Csc 0.8% · Csa 0.6% · Dsb 0.5%,78.51
+CHL.16.6.5_1,Valparaíso,San Felipe,San Felipe,BSk,6,66.27,15.99,9.13,22.35,319.22,2.33,1230.17,BSk 66.3% · Csb 24.7% · Csa 9.0%,51.07
+CHL.16.6.6_1,Valparaíso,San Felipe,Santa María,Csb,13,47.83,13.2,5.86,20.01,360.73,4.77,1180.0,Csb 47.8% · BSk 40.3% · Csa 6.6% · Dsc 5.3%,53.5
+CHL.16.5.6_1,Valparaíso,San Antonio,Santo Domingo,Csb,13,100.0,14.08,9.84,18.21,549.25,0.53,1262.42,Csb 100.0%,84.3
+CHL.16.7.6_1,Valparaíso,Valparaíso,Valparaíso,Csb,13,100.0,13.42,10.2,16.8,573.53,1.01,1275.35,Csb 100.0%,78.79
+CHL.16.8.4_1,Valparaíso,Marga Marga,Villa Alemana,Csb,13,100.0,14.08,9.38,18.72,520.68,0.98,1294.76,Csb 100.0%,81.99
+CHL.16.7.7_1,Valparaíso,Valparaíso,Viña del Mar,Csb,13,100.0,13.84,10.43,17.33,430.47,0.77,1281.67,Csb 100.0%,76.21
+CHL.16.3.5_1,Valparaíso,Petorca,Zapallar,Csb,13,100.0,14.97,10.95,19.01,488.06,1.0,1244.35,Csb 100.0%,80.98
+CHL.13.1.1_1,Ñuble,Diguillín,Bulnes,Csb,13,100.0,13.56,8.13,19.63,997.07,9.76,1214.07,Csb 100.0%,92.19
+CHL.13.1.2_1,Ñuble,Diguillín,Chillán,Csb,13,100.0,13.58,8.09,19.71,1261.21,11.06,1202.19,Csb 100.0%,90.62
+CHL.13.1.3_1,Ñuble,Diguillín,Chillán Viejo,Csb,13,100.0,13.62,8.16,19.73,1125.71,10.34,1195.52,Csb 100.0%,91.95
+CHL.13.2.1_1,Ñuble,Itata,Cobquecura,Csb,13,100.0,12.2,8.48,16.46,1277.02,10.2,1160.69,Csb 100.0%,93.2
+CHL.13.2.2_1,Ñuble,Itata,Coelemu,Csb,13,100.0,12.76,8.22,17.95,919.93,7.4,1151.27,Csb 100.0%,93.1
+CHL.13.3.1_1,Ñuble,Punilla,Coihueco,Csb,13,84.11,9.72,3.83,16.19,2304.49,25.4,1137.77,Csb 84.1% · Csc 9.3% · ET 5.2% · Dsc 1.4%,85.67
+CHL.13.1.4_1,Ñuble,Diguillín,El Carmen,Csb,13,98.96,11.71,6.23,17.69,2072.68,26.19,1146.1,Csb 99.0% · Cfb 1.0%,91.32
+CHL.13.2.3_1,Ñuble,Itata,Ninhue,Csb,13,100.0,13.2,7.9,19.17,761.09,5.91,1198.19,Csb 100.0%,93.15
+CHL.13.1.5_1,Ñuble,Diguillín,Pemuco,Csb,13,95.9,12.51,7.11,18.48,1615.07,20.17,1141.01,Csb 95.9% · Cfb 3.3% · Cfc 0.8%,90.35
+CHL.13.1.6_1,Ñuble,Diguillín,Pinto,Csb,13,63.41,7.3,1.33,13.99,2450.98,33.19,1110.46,Csb 63.4% · Csc 18.1% · ET 13.0% · Dsc 4.0% · Cfb 1.2%,75.64
+CHL.13.2.4_1,Ñuble,Itata,Portezuelo,Csb,13,100.0,13.2,8.04,19.02,805.72,6.83,1170.96,Csb 100.0%,92.32
+CHL.13.1.7_1,Ñuble,Diguillín,Quillón,Csb,13,100.0,13.27,7.86,19.37,908.48,8.27,1210.0,Csb 100.0%,92.19
+CHL.13.2.5_1,Ñuble,Itata,Quirihue,Csb,13,100.0,12.61,7.82,18.05,798.15,5.87,1173.09,Csb 100.0%,93.33
+CHL.13.2.6_1,Ñuble,Itata,Ranquil,Csb,13,100.0,13.05,7.89,18.92,861.98,7.14,1184.5,Csb 100.0%,92.48
+CHL.13.3.3_1,Ñuble,Punilla,San Carlos,Csb,13,100.0,13.57,7.93,19.8,1222.54,9.68,1235.44,Csb 100.0%,91.03
+CHL.13.3.4_1,Ñuble,Punilla,San Fabián,Csb,13,70.62,7.43,1.02,14.36,2342.51,25.0,1120.3,Csb 70.6% · Csc 19.0% · Dsc 6.1% · ET 4.3%,76.57
+CHL.13.1.8_1,Ñuble,Diguillín,San Ignacio,Csb,13,100.0,13.14,7.75,19.16,1698.44,17.99,1199.44,Csb 100.0%,92.21
+CHL.13.3.5_1,Ñuble,Punilla,San Nicolás,Csb,13,100.0,13.59,8.06,19.74,896.8,7.34,1228.58,Csb 100.0%,92.43
+CHL.13.2.7_1,Ñuble,Itata,Treguaco,Csb,13,100.0,12.84,8.25,18.07,832.49,6.83,1136.33,Csb 100.0%,93.19
+CHL.13.1.9_1,Ñuble,Diguillín,Yungay,Csb,13,84.09,11.59,6.13,17.56,1969.94,27.56,1117.98,Csb 84.1% · Cfb 13.1% · Cfc 2.7%,79.36
+CHL.13.3.2_1,Ñuble,Punilla,Ñiquén,Csb,13,100.0,13.71,7.99,19.98,1285.09,9.54,1241.85,Csb 100.0%,91.18

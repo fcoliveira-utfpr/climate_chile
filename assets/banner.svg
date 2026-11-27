@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ClimaTec CL — Köppen-Geiger, Thornthwaite, Holdridge">
+  <defs>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <!-- franja blanca con cantón azul y estrella; franja roja -->
+    <rect width="1200" height="150" fill="#FFFFFF"/>
+    <rect y="150" width="1200" height="150" fill="#D52B1E"/>
+    <rect width="150" height="150" fill="#0039A6"/>
+  </g>
+  <!-- estrella de cinco puntas -->
+  <polygon transform="translate(75 77)" fill="#FFFFFF"
+           points="0,-38 8.9,-12.3 36.1,-11.7 14.4,4.7 22.3,30.7 0,15.2 -22.3,30.7 -14.4,4.7 -36.1,-11.7 -8.9,-12.3"/>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="675" y="112" font-size="80" font-weight="800" fill="#0f172a">ClimaTec <tspan fill="#0039A6">C</tspan><tspan fill="#D52B1E">L</tspan></text>
+    <text x="600" y="214" font-size="28" font-weight="700" fill="#FFFFFF">Köppen-Geiger · Thornthwaite · Holdridge</text>
+    <text x="600" y="256" font-size="18" fill="#FFFFFF">CHELSA V2.1 · 1991–2020 · ~1 km · 343 comunas · ES · PT · EN</text>
+  </g>
+  <rect width="1200" height="300" rx="18" fill="none" stroke="#0f172a" stroke-opacity="0.15" stroke-width="2"/>
+</svg>
