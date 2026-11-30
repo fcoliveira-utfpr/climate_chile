@@ -1,11 +1,12 @@
+
 # dados pesados: publicados no Release do GitHub (ver README)
+# manuscrito (não publicar)
+*.pyc
+.venv/
+__pycache__/
+analises_artigo/figuras/
+artigo/
 dados_brutos/
 dados_brutos_log_download.txt
-__pycache__/
-*.pyc
-
-# manuscrito (não publicar)
-artigo/
-.venv/
-log_processamento.txt
 log_*.txt
+log_processamento.txt
