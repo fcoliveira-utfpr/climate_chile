@@ -7,6 +7,7 @@
   externos/beck/1991_2020/koppen_geiger_0p00833333.tif   Beck et al. (2023), 1 km
   externos/terraclimate/TerraClimate_19912020_{ppt,tmax,tmin,pet}.nc   normais globais
   externos/resolve/Ecoregions2017.zip           ecorregiões RESOLVE (Dinerstein et al., 2017)
+  externos/cr2met/CR2MET_{pr,tmean}_v2.5_*.nc    CR2MET v2.5 mensal 1960-2021, 0,05° (Boisier, 2023), p08b
 
 Os arquivos já baixados não são baixados de novo.
 """
@@ -34,13 +35,22 @@ URLS = {
     "terraclimate": ("http://thredds.northwestknowledge.net:8080/thredds/fileServer/TERRACLIMATE_ALL/"
                      "climatology/TerraClimate_19912020_{v}.nc"),
     "resolve": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+    # CR2MET v2.5 mensal (NetCDF3 sem compressão: ~0,9 GB P e ~0,5 GB T)
+    "cr2met": "https://ftp.cr2.cl/download/cr2met/v2.5/{var}/{arq}",
 }
+CR2MET = {"pr": "CR2MET_pr_v2.5_mon_stats_1960_2021_005deg.nc", "tmean": "CR2MET_tmean_v2.5_mon_1960_2021_005deg.nc"}
 
 
-def baixar(url, destino, desc=None, timeout=600):
+def baixar(url, destino, desc=None, timeout=600, conferir_tamanho=False):
     destino.parent.mkdir(parents=True, exist_ok=True)
     if destino.exists() and destino.stat().st_size > 0:
-        return destino
+        if not conferir_tamanho:
+            return destino
+        total = int(requests.head(url, timeout=60, headers=UA, allow_redirects=True).headers.get("content-length", 0))
+        if total in (0, destino.stat().st_size):
+            return destino
+        print(f"{destino.name}: {destino.stat().st_size} de {total} bytes; baixando de novo")
+        destino.unlink()
     tmp = destino.with_name(destino.name + ".part")
     with requests.get(url, stream=True, timeout=timeout, headers=UA) as r:
         r.raise_for_status()
@@ -50,9 +60,9 @@ def baixar(url, destino, desc=None, timeout=600):
             for bloco in r.iter_content(1 << 20):
                 f.write(bloco)
                 barra.update(len(bloco))
-    if tmp.stat().st_size == 0:
+    if tmp.stat().st_size == 0 or (total and tmp.stat().st_size != total):
         tmp.unlink()
-        raise RuntimeError(f"Download vazio: {url}")
+        raise RuntimeError(f"Download vazio ou incompleto: {url}")
     tmp.replace(destino)
     return destino
 
@@ -108,6 +118,9 @@ def main():
     beck()
     terraclimate()
     baixar(URLS["resolve"], EXT / "resolve" / "Ecoregions2017.zip")
+    for var, arq in CR2MET.items():   # já houve download truncado: confere o tamanho
+        baixar(URLS["cr2met"].format(var=var, arq=arq), EXT / "cr2met" / arq, desc=f"CR2MET {var}",
+               timeout=3000, conferir_tamanho=True)
     print("Dados externos ok")
 
 

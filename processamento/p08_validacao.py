@@ -51,7 +51,22 @@ def na_grade(src_path, banda, transform, crs, shape, resampling=Resampling.neare
 # ---------------------------------------------------------------------------
 # 1. Estações
 # ---------------------------------------------------------------------------
-def estacoes(lin_lon_lat):
+def _posicoes(coords):
+    """{id: (lin, col)} na grade CHELSA, só para estações sobre o Chile classificado."""
+    transform, _, shape = C.grade()
+    inv_t = ~transform
+    pos = {}
+    for i, (lon, lat) in coords.items():
+        c, l = inv_t * (lon, lat)
+        l, c = int(l), int(c)
+        if 0 <= l < shape[0] and 0 <= c < shape[1] and DENTRO[l, c]:
+            pos[i] = (l, c)
+    return pos
+
+
+def serie_ghcn():
+    """Temperatura média mensal das estações GHCN-Daily do Chile, 1991-2020.
+    Devolve (mensais {id: Series[(ano, mes)]}, metadados DataFrame indexado por id, posições na grade)."""
     pasta = EXT / "ghcn"
     st = pd.read_fwf(pasta / "ghcnd-stations.txt", colspecs=[(0, 11), (12, 20), (21, 30), (31, 37), (41, 71)],
                      names=["id", "lat", "lon", "elev", "nome"])
@@ -91,16 +106,13 @@ def estacoes(lin_lon_lat):
             mensais[i] = m
     st = st.set_index("id").loc[list(mensais)]
     print(f"Estações com >= 120 meses completos: {len(mensais)}")
+    pos = _posicoes({i: (r.lon, r.lat) for i, r in st.iterrows()})
+    return {i: m for i, m in mensais.items() if i in pos}, st, pos
 
-    transform, _, shape = C.grade()
-    inv_t = ~transform
-    pos = {}
-    for i, r in st.iterrows():
-        c, l = inv_t * (r.lon, r.lat)
-        l, c = int(l), int(c)
-        if 0 <= l < shape[0] and 0 <= c < shape[1] and DENTRO[l, c]:   # só estações sobre o Chile classificado
-            pos[i] = (l, c)
-    mensais = {i: m for i, m in mensais.items() if i in pos}
+
+def estacoes(lin_lon_lat):
+    mensais, st, pos = serie_ghcn()
+    shape = C.grade()[2]
     chelsa = {i: {} for i in mensais}
     for ano in C.ANOS:
         for mes in range(1, 13):
@@ -126,10 +138,9 @@ def estacoes(lin_lon_lat):
                 n_mais_frio=int((tab.vies < 0).sum()), r_medio=round(float(tab.r.mean()), 3))
 
 
-def estacoes_precip():
-    """Precipitação: NOAA GSOD (rede sinótica da DMC). Só dias com total completo (flags D, E, F, G)
-    ou sem relato (I) e sem ocorrência de chuva/neve no dia (FRSHTT) = 0 mm; mês válido com >= 27 dias completos (total escalado para o mês inteiro).
-    Normal mensal da estação e do CHELSA nos MESMOS meses válidos; viés relativo do total anual."""
+def serie_gsod():
+    """Precipitação mensal das estações GSOD do Chile, 1991-2020 (critérios em estacoes_precip).
+    Devolve (meses_val {id: Series[(ano, mes)]}, meta {id: dict}, posições na grade)."""
     pasta = EXT / "gsod"
     h = pd.read_csv(pasta / "isd-history.csv", dtype=str)
     h = h[(h.CTRY == "CI") & (h.END >= "20150101") & (h.BEGIN <= "19960101")]
@@ -159,15 +170,16 @@ def estacoes_precip():
             meses_val[i] = m
             meta[i] = dict(nome=r["STATION NAME"].title(), lat=float(r.LAT), lon=float(r.LON),
                            elev=float(r["ELEV(M)"]))
-    transform, _, shape = C.grade()
-    inv_t = ~transform
-    pos = {}
-    for i, mm in meta.items():
-        c, l = inv_t * (mm["lon"], mm["lat"])
-        l, c = int(l), int(c)
-        if 0 <= l < shape[0] and 0 <= c < shape[1] and DENTRO[l, c]:   # só estações sobre o Chile classificado
-            pos[i] = (l, c)
-    meses_val = {i: m for i, m in meses_val.items() if i in pos}
+    pos = _posicoes({i: (mm["lon"], mm["lat"]) for i, mm in meta.items()})
+    return {i: m for i, m in meses_val.items() if i in pos}, meta, pos
+
+
+def estacoes_precip():
+    """Precipitação: NOAA GSOD (rede sinótica da DMC). Só dias com total completo (flags D, E, F, G)
+    ou sem relato (I) e sem ocorrência de chuva/neve no dia (FRSHTT) = 0 mm; mês válido com >= 27 dias completos (total escalado para o mês inteiro).
+    Normal mensal da estação e do CHELSA nos MESMOS meses válidos; viés relativo do total anual."""
+    meses_val, meta, pos = serie_gsod()
+    shape = C.grade()[2]
     ch = {i: {} for i in meses_val}
     for ano in C.ANOS:
         for mes in range(1, 13):

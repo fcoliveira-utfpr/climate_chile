@@ -6,7 +6,7 @@ import sys
 import time
 
 ETAPAS = ["p00_externos", "p01_baixar_chelsa", "p02_normal", "p03_limites", "p04_classificar", "p05_estabilidade",
-          "p06_unidades", "p07_camadas", "p08_validacao", "p09_atlas"]
+          "p06_unidades", "p07_camadas", "p08_validacao", "p08b_cr2met", "p09_atlas"]
 
 inicio = sys.argv[1] if len(sys.argv) > 1 else "p00"
 for e in ETAPAS[[i for i, x in enumerate(ETAPAS) if x.startswith(inicio)][0]:]:

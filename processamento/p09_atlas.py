@@ -143,6 +143,9 @@ def main():
     val = json.loads((C.CLASSES_DIR / "validacao.json").read_text(encoding="utf-8"))
     est = np.load(C.CLASSES_DIR / "estabilidade.npz")
     vpx = np.load(C.CLASSES_DIR / "validacao_pixels.npz")
+    cr2 = (json.loads((C.CLASSES_DIR / "validacao_cr2met.json").read_text(encoding="utf-8"))
+           if (C.CLASSES_DIR / "validacao_cr2met.json").exists() else None)     # p08b (opcional)
+    cpx = np.load(C.CLASSES_DIR / "cr2met_pixels.npz") if cr2 else None
     eco = gpd.read_file(C.CLASSES_DIR / "ecorregioes_chl.gpkg")
     area = px["area"]
     media_est = {k: float(np.nansum(est[k] * area) / area[np.isfinite(est[k])].sum()) for k in ("koppen", "umidade", "zona")}
@@ -226,6 +229,26 @@ def main():
         tit_tc = {"es": "Köppen-Geiger con TerraClimate", "pt": "Köppen-Geiger com TerraClimate", "en": "Köppen-Geiger with TerraClimate"}[lg]
         mapa_classes(B, vpx["tc_koppen"], "koppen", tit_tc, "fig_val_terraclimate.png", lg)
 
+        # --- CR2MET: diferença de P e concordância do Köppen
+        if cr2:
+            fig, axs = B.paineis(2)
+            gp = B.grade(cpx["p_dif_rel"])
+            im = B.eixos(axs[0], lg, lambda ax: ax.imshow(gp, extent=B.ext, cmap="BrBG", vmin=-60, vmax=60,
+                                                          interpolation="nearest"))
+            fig.colorbar(im, ax=list(axs[0]), shrink=0.7, pad=0.02, extend="both").set_label("%")
+            conc = (cpx["koppen"] == px["koppen"]).astype(float)
+            conc[~cpx["ok"]] = np.nan
+            gc = B.grade(conc)
+            B.eixos(axs[1], lg, lambda ax: ax.imshow(gc, extent=B.ext, cmap=ListedColormap(["#d7301f", "#9ecae1"]),
+                                                     vmin=0, vmax=1, interpolation="nearest"))
+            fig.colorbar(im, ax=list(axs[1]), shrink=0.7, pad=0.02).ax.set_visible(False)   # alinha as duas linhas
+            axs[0, 1].set_title({"es": "Precipitación anual: (CR2MET − CHELSA) / CHELSA",
+                                 "pt": "Precipitação anual: (CR2MET − CHELSA) / CHELSA",
+                                 "en": "Annual precipitation: (CR2MET − CHELSA) / CHELSA"}[lg], fontsize=10, fontweight="bold")
+            axs[1, 1].set_title(f"Köppen-Geiger: CR2MET × {T[lg]['este']}", fontsize=10, fontweight="bold")
+            axs[1, -1].legend(handles=[Patch(color="#9ecae1", label=T[lg]["concorda"]), Patch(color="#d7301f", label=T[lg]["discorda"])],
+                              loc="upper left", bbox_to_anchor=(1.04, 1), fontsize=7, frameon=False)
+            salvar(fig, "fig_val_cr2met.png", lg)
         # --- estabilidade
         tit_est = {"koppen": {"es": "Estabilidad interanual — Köppen-Geiger", "pt": "Estabilidade interanual — Köppen-Geiger", "en": "Interannual stability — Köppen-Geiger"},
                    "umidade": {"es": "Estabilidad interanual — Thornthwaite (humedad)", "pt": "Estabilidade interanual — Thornthwaite (umidade)", "en": "Interannual stability — Thornthwaite (moisture)"},
@@ -243,12 +266,14 @@ def main():
         vs = f"{s['T_vies']['dT']:+.2f}".replace(".", ",")
         rot = {lg_: {"T-0.5": "T −0,5 °C", "T+0.5": "T +0,5 °C", "T_vies": f"T {vs} °C",
                      "P-10%": "P −10%", "P+10%": "P +10%", "CAD50": cad + " 50 mm", "CAD150": cad + " 150 mm",
-                     "ETP+10%": etp + " +10%", "ETP_metodo": met, "TC": "TerraClimate"}
+                     "ETP+10%": etp + " +10%", "ETP_metodo": met, "TC": "TerraClimate", "CR2": "CR2MET"}
                for lg_, cad, etp, met in (("es", "CAD", "ETP", "Método de la ETP"), ("pt", "CAD", "ETP", "Método da ETP"),
                                           ("en", "AWC", "PET", "PET method"))}[lg]
         tc = val["terraclimate"]
         dados = {c: {k: v for k, v in s[c].items() if k != 'dT'} for c in cenarios}
         dados["TC"] = dict(koppen=100 - tc["koppen"], umidade=100 - tc["umidade"], zona=100 - tc["zona"])
+        if cr2:
+            dados["CR2"] = dict(koppen=100 - cr2["koppen"], umidade=100 - cr2["umidade"], zona=100 - cr2["zona"])
         sist = [("koppen", "Köppen-Geiger", "#2563eb"), ("umidade", "Thornthwaite", "#0891b2"), ("zona", "Holdridge", "#dc2626")]
         fig, ax = plt.subplots(figsize=(8, 6))
         y = np.arange(len(dados))
@@ -280,6 +305,8 @@ def main():
     ep = val["estacoes_precip"]
     e, b_, tcv, sv, ec = val["estacoes"], val["beck"], val["terraclimate"], val["sensibilidade"], val["ecorregioes"]
     eco_top = ec["tabela"][:4]
+    if cr2:
+        cd, cf, ce = cr2["diferencas"]["pais"], cr2["diferencas"]["faixas"], cr2["estacoes"]
     zn = lambda z, lg: nome_classe("holdridge", z, lg)
 
     def eco_txt(lg):
@@ -324,6 +351,10 @@ def main():
             es=f"Köppen-Geiger calculado con las normales 1991–2020 de TerraClimate (~4 km). Concordancia con CHELSA: Köppen {tcv['koppen']:.1f}%, Thornthwaite (humedad) {tcv['umidade']:.1f}%, Holdridge {tcv['zona']:.1f}% del área.",
             pt=f"Köppen-Geiger calculado com as normais 1991–2020 do TerraClimate (~4 km). Concordância com o CHELSA: Köppen {tcv['koppen']:.1f}%, Thornthwaite (umidade) {tcv['umidade']:.1f}%, Holdridge {tcv['zona']:.1f}% da área.",
             en=f"Köppen-Geiger computed from the 1991–2020 TerraClimate normals (~4 km). Agreement with CHELSA: Köppen {tcv['koppen']:.1f}%, Thornthwaite (moisture) {tcv['umidade']:.1f}%, Holdridge {tcv['zona']:.1f}% of the area.")),
+        *([] if not cr2 else [dict(arquivo="fig_val_cr2met.png", largo=True, legenda=dict(
+            es=f"Comparación con CR2MET v2.5 (Boisier, 2023; 0,05°, normales 1991–2020). Arriba: diferencia relativa de la precipitación anual; en el área del país, CR2MET suma {100 * cd['p_razao_volume']:.0f}% del volumen de CHELSA (Norte {100 * cf['norte']['p_razao_volume']:.0f}%, Centro {100 * cf['centro']['p_razao_volume']:.0f}%, Sur {100 * cf['sur']['p_razao_volume']:.0f}%) y la temperatura media difiere en {cd['t_dif']:+.2f} °C. Abajo: concordancia del Köppen-Geiger calculado con CR2MET: {cr2['koppen']:.1f}% del área ({cr2['koppen_grupos']:.1f}% en los grupos); Thornthwaite (humedad, con la ETP de CHELSA) {cr2['umidade']:.1f}%, Holdridge {cr2['zona']:.1f}%. En {ce['p']['n']} estaciones GSOD, el sesgo relativo mediano de la precipitación es {ce['p']['vies_rel_mediano_cr2met']:+.1f}% para CR2MET y {ce['p']['vies_rel_mediano_chelsa']:+.1f}% para CHELSA (CR2MET se calibra con estaciones de la DMC, por lo que no es independiente).",
+            pt=f"Comparação com o CR2MET v2.5 (Boisier, 2023; 0,05°, normais 1991–2020). Acima: diferença relativa da precipitação anual; na área do país, o CR2MET soma {100 * cd['p_razao_volume']:.0f}% do volume do CHELSA (Norte {100 * cf['norte']['p_razao_volume']:.0f}%, Centro {100 * cf['centro']['p_razao_volume']:.0f}%, Sul {100 * cf['sur']['p_razao_volume']:.0f}%) e a temperatura média difere em {cd['t_dif']:+.2f} °C. Abaixo: concordância do Köppen-Geiger calculado com o CR2MET: {cr2['koppen']:.1f}% da área ({cr2['koppen_grupos']:.1f}% nos grupos); Thornthwaite (umidade, com a ETP do CHELSA) {cr2['umidade']:.1f}%, Holdridge {cr2['zona']:.1f}%. Em {ce['p']['n']} estações GSOD, o viés relativo mediano da precipitação é {ce['p']['vies_rel_mediano_cr2met']:+.1f}% para o CR2MET e {ce['p']['vies_rel_mediano_chelsa']:+.1f}% para o CHELSA (o CR2MET é calibrado com estações da DMC, então não é independente).",
+            en=f"Comparison with CR2MET v2.5 (Boisier, 2023; 0.05°, 1991–2020 normals). Top: relative difference of annual precipitation; over the country's area, CR2MET amounts to {100 * cd['p_razao_volume']:.0f}% of the CHELSA volume (North {100 * cf['norte']['p_razao_volume']:.0f}%, Centre {100 * cf['centro']['p_razao_volume']:.0f}%, South {100 * cf['sur']['p_razao_volume']:.0f}%) and mean temperature differs by {cd['t_dif']:+.2f} °C. Bottom: agreement of the Köppen-Geiger computed with CR2MET: {cr2['koppen']:.1f}% of the area ({cr2['koppen_grupos']:.1f}% for the groups); Thornthwaite (moisture, with CHELSA PET) {cr2['umidade']:.1f}%, Holdridge {cr2['zona']:.1f}%. At {ce['p']['n']} GSOD stations, the median relative precipitation bias is {ce['p']['vies_rel_mediano_cr2met']:+.1f}% for CR2MET and {ce['p']['vies_rel_mediano_chelsa']:+.1f}% for CHELSA (CR2MET is calibrated with DMC stations, so it is not independent)."))]),
         *[dict(arquivo=f"fig_estabilidad_{k}.png", legenda=dict(
             es=f"Estabilidad interanual de la clase, {nm['es']} ({a[k][0]}–{a[k][1]}): porcentaje de años clasificados en la misma clase de la normal 1991–2020 (media {media_est[k]:.0f}%).",
             pt=f"Estabilidade interanual da classe, {nm['pt']} ({a[k][0]}–{a[k][1]}): porcentagem de anos classificados na mesma classe da normal 1991–2020 (média {media_est[k]:.0f}%).",
@@ -336,9 +367,9 @@ def main():
             pt=f"Zonas de vida de Holdridge e limites das ecorregiões RESOLVE (2017). Zona dominante nas maiores ecorregiões: {eco_txt('pt')}. Atribuindo a cada ecorregião sua zona dominante, a correspondência é de {ec['concordancia']:.1f}% da área.",
             en=f"Holdridge life zones and RESOLVE (2017) ecoregion boundaries. Dominant zone in the largest ecoregions: {eco_txt('en')}. Assigning each ecoregion its dominant zone, the correspondence is {ec['concordancia']:.1f}% of the area.")),
         dict(arquivo="fig_sensibilidad.png", legenda=dict(
-            es="Sensibilidad de las clasificaciones: porcentaje del área del país que cambia de clase al perturbar la temperatura (±0,5 °C y la corrección del sesgo medio frente a las estaciones), la precipitación (±10%), la CAD (50 y 150 mm), la ETP (+10%) o el método de la ETP (Thornthwaite 1948 en lugar de Penman-Monteith; Penman-Monteith en lugar de la ETP de Holdridge), y al usar TerraClimate.",
-            pt="Sensibilidade das classificações: porcentagem da área do país que muda de classe ao perturbar a temperatura (±0,5 °C e a correção do viés médio frente às estações), a precipitação (±10%), a CAD (50 e 150 mm), a ETP (+10%) ou o método da ETP (Thornthwaite 1948 em vez de Penman-Monteith; Penman-Monteith em vez da ETP de Holdridge), e ao usar o TerraClimate.",
-            en="Sensitivity of the classifications: percentage of the country's area changing class when perturbing temperature (±0.5 °C and the correction of the mean bias against stations), precipitation (±10%), the AWC (50 and 150 mm), PET (+10%) or the PET method (Thornthwaite 1948 instead of Penman-Monteith; Penman-Monteith instead of Holdridge PET), and when using TerraClimate.")),
+            es="Sensibilidad de las clasificaciones: porcentaje del área del país que cambia de clase al perturbar la temperatura (±0,5 °C y la corrección del sesgo medio frente a las estaciones), la precipitación (±10%), la CAD (50 y 150 mm), la ETP (+10%) o el método de la ETP (Thornthwaite 1948 en lugar de Penman-Monteith; Penman-Monteith en lugar de la ETP de Holdridge), y al usar TerraClimate o CR2MET.",
+            pt="Sensibilidade das classificações: porcentagem da área do país que muda de classe ao perturbar a temperatura (±0,5 °C e a correção do viés médio frente às estações), a precipitação (±10%), a CAD (50 e 150 mm), a ETP (+10%) ou o método da ETP (Thornthwaite 1948 em vez de Penman-Monteith; Penman-Monteith em vez da ETP de Holdridge), e ao usar o TerraClimate ou o CR2MET.",
+            en="Sensitivity of the classifications: percentage of the country's area changing class when perturbing temperature (±0.5 °C and the correction of the mean bias against stations), precipitation (±10%), the AWC (50 and 150 mm), PET (+10%) or the PET method (Thornthwaite 1948 instead of Penman-Monteith; Penman-Monteith instead of Holdridge PET), and when using TerraClimate or CR2MET.")),
     ]))
     (C.SITE_ATLAS / "atlas.json").write_text(json.dumps({"grupos": G}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("atlas.json ok")

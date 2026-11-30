@@ -196,6 +196,15 @@
      }
     },
     {
+     "arquivo": "fig_val_cr2met.png",
+     "largo": true,
+     "legenda": {
+      "es": "Comparación con CR2MET v2.5 (Boisier, 2023; 0,05°, normales 1991–2020). Arriba: diferencia relativa de la precipitación anual; en el área del país, CR2MET suma 71% del volumen de CHELSA (Norte 57%, Centro 91%, Sur 63%) y la temperatura media difiere en +0.01 °C. Abajo: concordancia del Köppen-Geiger calculado con CR2MET: 72.0% del área (87.2% en los grupos); Thornthwaite (humedad, con la ETP de CHELSA) 77.1%, Holdridge 54.1%. En 11 estaciones GSOD, el sesgo relativo mediano de la precipitación es +16.2% para CR2MET y +36.5% para CHELSA (CR2MET se calibra con estaciones de la DMC, por lo que no es independiente).",
+      "pt": "Comparação com o CR2MET v2.5 (Boisier, 2023; 0,05°, normais 1991–2020). Acima: diferença relativa da precipitação anual; na área do país, o CR2MET soma 71% do volume do CHELSA (Norte 57%, Centro 91%, Sul 63%) e a temperatura média difere em +0.01 °C. Abaixo: concordância do Köppen-Geiger calculado com o CR2MET: 72.0% da área (87.2% nos grupos); Thornthwaite (umidade, com a ETP do CHELSA) 77.1%, Holdridge 54.1%. Em 11 estações GSOD, o viés relativo mediano da precipitação é +16.2% para o CR2MET e +36.5% para o CHELSA (o CR2MET é calibrado com estações da DMC, então não é independente).",
+      "en": "Comparison with CR2MET v2.5 (Boisier, 2023; 0.05°, 1991–2020 normals). Top: relative difference of annual precipitation; over the country's area, CR2MET amounts to 71% of the CHELSA volume (North 57%, Centre 91%, South 63%) and mean temperature differs by +0.01 °C. Bottom: agreement of the Köppen-Geiger computed with CR2MET: 72.0% of the area (87.2% for the groups); Thornthwaite (moisture, with CHELSA PET) 77.1%, Holdridge 54.1%. At 11 GSOD stations, the median relative precipitation bias is +16.2% for CR2MET and +36.5% for CHELSA (CR2MET is calibrated with DMC stations, so it is not independent)."
+     }
+    },
+    {
      "arquivo": "fig_estabilidad_koppen.png",
      "legenda": {
       "es": "Estabilidad interanual de la clase, Köppen-Geiger (1991–2020): porcentaje de años clasificados en la misma clase de la normal 1991–2020 (media 73%).",
@@ -231,9 +240,9 @@
     {
      "arquivo": "fig_sensibilidad.png",
      "legenda": {
-      "es": "Sensibilidad de las clasificaciones: porcentaje del área del país que cambia de clase al perturbar la temperatura (±0,5 °C y la corrección del sesgo medio frente a las estaciones), la precipitación (±10%), la CAD (50 y 150 mm), la ETP (+10%) o el método de la ETP (Thornthwaite 1948 en lugar de Penman-Monteith; Penman-Monteith en lugar de la ETP de Holdridge), y al usar TerraClimate.",
-      "pt": "Sensibilidade das classificações: porcentagem da área do país que muda de classe ao perturbar a temperatura (±0,5 °C e a correção do viés médio frente às estações), a precipitação (±10%), a CAD (50 e 150 mm), a ETP (+10%) ou o método da ETP (Thornthwaite 1948 em vez de Penman-Monteith; Penman-Monteith em vez da ETP de Holdridge), e ao usar o TerraClimate.",
-      "en": "Sensitivity of the classifications: percentage of the country's area changing class when perturbing temperature (±0.5 °C and the correction of the mean bias against stations), precipitation (±10%), the AWC (50 and 150 mm), PET (+10%) or the PET method (Thornthwaite 1948 instead of Penman-Monteith; Penman-Monteith instead of Holdridge PET), and when using TerraClimate."
+      "es": "Sensibilidad de las clasificaciones: porcentaje del área del país que cambia de clase al perturbar la temperatura (±0,5 °C y la corrección del sesgo medio frente a las estaciones), la precipitación (±10%), la CAD (50 y 150 mm), la ETP (+10%) o el método de la ETP (Thornthwaite 1948 en lugar de Penman-Monteith; Penman-Monteith en lugar de la ETP de Holdridge), y al usar TerraClimate o CR2MET.",
+      "pt": "Sensibilidade das classificações: porcentagem da área do país que muda de classe ao perturbar a temperatura (±0,5 °C e a correção do viés médio frente às estações), a precipitação (±10%), a CAD (50 e 150 mm), a ETP (+10%) ou o método da ETP (Thornthwaite 1948 em vez de Penman-Monteith; Penman-Monteith em vez da ETP de Holdridge), e ao usar o TerraClimate ou o CR2MET.",
+      "en": "Sensitivity of the classifications: percentage of the country's area changing class when perturbing temperature (±0.5 °C and the correction of the mean bias against stations), precipitation (±10%), the AWC (50 and 150 mm), PET (+10%) or the PET method (Thornthwaite 1948 instead of Penman-Monteith; Penman-Monteith instead of Holdridge PET), and when using TerraClimate or CR2MET."
      }
     }
    ]

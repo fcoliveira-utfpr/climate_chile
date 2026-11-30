@@ -72,7 +72,7 @@ On each map:
 - direct link to a commune and to a point: `mapa.html?sistema=koppen&comuna=CHL.14.5.31_1&ponto=-33.45,-70.66`
   (GADM `GID_3` code; latitude, longitude).
 
-The **Atlas** brings together 24 national maps (classifications, climatological variables, validation, stability and
+The **Atlas** brings together 25 national maps (classifications, climatological variables, validation, stability and
 sensitivity), in all three languages. Because Chile is ~10° wide and ~39° long, every map is drawn as three
 latitude bands side by side (North 17°–30.3° S, Centre 30.3°–43.7° S, South 43.7°–57° S) at the same scale.
 
@@ -144,11 +144,11 @@ climate_chile/
 │   ├── camadas.json                     # path and geographic bounds of each PNG layer
 │   └── camadas/                         # pixel-by-pixel classification (indexed PNG, Web Mercator)
 │
-├── 📚 atlas/                            # atlas.json + 24 figures in es/ pt/ en/
+├── 📚 atlas/                            # atlas.json + 25 figures in es/ pt/ en/
 │
 └── 🐍 processamento/                    # full processing chain (Python)
     ├── config.py · classif.py           # settings and vectorized classification helpers
-    ├── p00_externos.py                  # GADM, GHCN-Daily, GSOD, Beck et al. (2023), TerraClimate, RESOLVE
+    ├── p00_externos.py                  # GADM, GHCN-Daily, GSOD, Beck et al. (2023), TerraClimate, RESOLVE, CR2MET
     ├── p01_baixar_chelsa.py             # CHELSA V2.1 monthly download (COG window reads)
     ├── p02_normal.py                    # 1991-2020 normals
     ├── p03_limites.py                   # GADM boundaries (clipped to continental Chile) and rasterized communes
@@ -157,6 +157,7 @@ climate_chile/
     ├── p06_unidades.py                  # commune tables, composition and monthly normals
     ├── p07_camadas.py                   # 3x3 mode filter, Web Mercator PNG layers
     ├── p08_validacao.py                 # stations, Beck et al. (2023), TerraClimate, sensitivity, ecoregions
+    ├── p08b_cr2met.py                   # comparison with CR2MET v2.5 (gridded product for Chile)
     ├── p09_atlas.py                     # atlas figures (es/pt/en)
     └── executar_tudo.py                 # runs the chain (python executar_tudo.py [first_step])
 ```
@@ -217,6 +218,8 @@ Same as [ClimaTec AR](https://github.com/fcoliveira-utfpr/climate_argentina) and
 | Annual precipitation vs. 11 synoptic stations (NOAA GSOD¹) | median relative bias +36.5%; 2 stations within ±10%; monthly r = 0.94 |
 | Köppen-Geiger vs. Beck et al. (2023), V2, 1991–2020, 1 km | 77.2% of the area (89.9% for the main groups) |
 | Same classifications with TerraClimate 1991–2020 | Köppen 65.4% · Thornthwaite moisture 70.2% · Holdridge 45.0% |
+| Same classifications with CR2MET v2.5 1991–2020 (0.05°)² | Köppen 72.0% (87.2% for the groups) · Thornthwaite moisture 77.1% · Holdridge 54.2% |
+| Annual precipitation, CR2MET vs. CHELSA | CR2MET = 71% of the CHELSA volume (North 57%, Centre 91%, South 63%); mean temperature (CR2MET − CHELSA): −0.96 / +0.55 / +0.59 °C |
 | Interannual stability (share of years in the normal's class) | Köppen 73% · Thornthwaite 78% · Holdridge 73% |
 | Sensitivity (% of the area that changes class) | T ±0.5 °C: Köppen 8–9%, Holdridge 15–16%; P ±10%: 3% / 13–16% / 7–8%; AWC 50–150 mm: ≈ 2%; PET method: Thornthwaite 38%, Holdridge 46% |
 
@@ -228,6 +231,17 @@ the coastal Atacama, where the observed normal is a few mm) and much wetter than
 (mean difference ≈ 900 mm/year). In the south (Valdivia, Punta Arenas) it agrees with the stations within 3%.
 The Köppen-Geiger classes are robust to this bias (P −10%: 3% of the area changes class); the Thornthwaite moisture
 classes of central Chile are the most affected.
+
+² **CR2MET v2.5** (Boisier, 2023) is the reference gridded product for Chile (daily precipitation and temperature,
+0.05°, calibrated with DMC and DGA stations, so it is not independent from the station comparison). Its 1991–2020
+normals were sampled at each ~1 km CHELSA pixel. CHELSA has more precipitation volume than CR2MET in all 16 regions: the difference
+is small from Valparaíso to Los Lagos (CR2MET 76–95% of CHELSA) and large in the Norte Grande and Norte Chico
+(48–69%) and in Aysén and Magallanes (55–71%). At the same 11 GSOD stations the median bias of CR2MET is +16%
+(CHELSA +36%), which confirms that part of the GSOD gap comes from incomplete station totals. Replacing only the
+precipitation by CR2MET changes the Köppen-Geiger class of 10.5% of the area; replacing only the temperature changes
+19.8% (the 5 km grid smooths the Andean relief), so most of the Köppen disagreement between the two datasets
+comes from temperature in the Andes, not from the precipitation bias. Agreement with Beck et al. (2023) is 72.6% for the
+Köppen map computed with CR2MET and 77.2% for CHELSA.
 
 <p align="center"><img src="assets/divisor.svg" width="100%" height="12" alt=""></p>
 
@@ -241,7 +255,7 @@ python executar_tudo.py          # ~1.5 h; downloads ~3 GB of CHELSA clips and ~
 ```
 
 `p00_externos.py` downloads the boundaries and the validation data (GADM 4.1, GHCN-Daily, NOAA GSOD, Beck et al. 2023,
-TerraClimate, RESOLVE 2017) from their original sources. To skip the CHELSA download, unzip the assets of the
+TerraClimate, RESOLVE 2017, CR2MET v2.5) from their original sources. To skip the CHELSA download, unzip the assets of the
 [Release](https://github.com/fcoliveira-utfpr/climate_chile/releases) into `dados_brutos/` and resume the chain from
 any step (e.g. `python executar_tudo.py p04`).
 
@@ -282,6 +296,8 @@ print(koppen["koppen"].value_counts())
 - **GHCN-Daily** — Menne, M. J. et al. (2012). *J. Atmos. Oceanic Technol.*, 29, 897–910.
 - **NOAA GSOD** — Global Surface Summary of the Day, NOAA NCEI.
 - **TerraClimate** — Abatzoglou, J. T. et al. (2018). *Scientific Data*, 5, 170191.
+- **CR2MET v2.5** — Boisier, J. P. (2023). *CR2MET: A high-resolution precipitation and temperature dataset for the
+  period 1960–2021 in continental Chile* (v2.5) [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.7529682>
 - **Köppen-Geiger 1 km** — Beck, H. E. et al. (2023). *Scientific Data*, 10, 724.
 - **Ecoregions 2017** — Dinerstein, E. et al. (2017). *BioScience*, 67, 534–545.
 
