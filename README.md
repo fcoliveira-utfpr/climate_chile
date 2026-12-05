@@ -26,10 +26,7 @@
 Climate classifications of **Köppen-Geiger**, **Thornthwaite** and **Holdridge life zones** for continental
 Chile, computed at each ~1 km pixel (≈ 1.13 million pixels) from the **1991–2020** climatological normals of
 **CHELSA V2.1**, using the [`agrometeorologiapy`](https://github.com/fcoliveira-utfpr/agrometeorologiapy) library,
-and summarized by **commune (comuna)** (343) and **region** (16). This is the Chilean version of
-[ClimaTec AR — climate_argentina](https://fcoliveira-utfpr.github.io/climate_argentina/),
-[ClimaTec PY — climate_paraguay](https://fcoliveira-utfpr.github.io/climate_paraguay/) and
-[ClimaTec Data — climas_brasil](https://fcoliveira-utfpr.github.io/climas_brasil/), with the same methodology.
+and summarized by **commune (comuna)** (343) and **region** (16). 
 
 > **Coverage.** Continental Chile, including Chiloé, the Patagonian archipelagos and Chilean Tierra del Fuego.
 > Oceanic insular Chile (Rapa Nui, Juan Fernández, Desventuradas, Salas y Gómez) is not included: these are small
